@@ -13,8 +13,7 @@ h
  <li><a href="https://en.wikipedia.org/wiki/SOLID">SOLID </a>: Use solid principles sparingly where you see it fit to make sure your code is easier to work with.</li>
  <li><a href="https://www.c-sharpcorner.com/UploadFile/e6a07d/pillars-of-oop/">Pillars of OOP</a>: abstraction, encapsulation, inheritance, and polymorphism</li>
  <li><a href="https://refactoring.guru/design-patterns">Design patterns </a>: These again can provide elegant solutions where the issues seen in your context allign with the reasoning of using a certain pattern</li>
- <li><a href="https://en.wikipedia.org/wiki/Coupling_(computer_programming)#:~:text=In%20software%20engineering%2C%20coupling%20is,of%20the%20relationships%20between%20modules.&text=Coupling%20is%20usually%20contrasted%20with%20cohesion."> Decoupling </a>: Make sure your code is not super hard-coded and coupled. use common decoupling practices to avoid this.</li>
-<li>Think then code: Try to think about how you will structure your code and visualize. then you will only need to code a small amount of time.</li>
+ <li><a href="https://en.wikipedia.org/wiki/Coupling_(computer_programming)#:~:text=In%20software%20engineering%2C%20coupling%20is,of%20the%20relationships%20between%20modules.&text=Coupling%20is%20usually%20contrasted%20with%20cohesion.">Decoupling </a>: Make sure your code is not super hard-coded and coupled. use common decoupling practices to avoid this.</li>
 </ul>
 
 ## C# Code conventions:
@@ -78,6 +77,29 @@ public class Player
 ### Use [`sealed`](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/sealed) keyword
 
 When a class is not meant to be inherited from use the `sealed` keyword. this will 
+
+
+### Use [`Namespaces`](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/namespaces)
+
+Use namespace to scope certain scripts into a catagory
+
+Example:
+```cs
+Namespace UI
+{
+    public sealed class HUD : MonoBehaviour
+}
+```
+```cs
+Namespace Interactables
+{
+    public abstract class Powerup : MonoBehaviour
+}
+```
+
+### Comments:
+
+Dont use comments if you want to explain your code, for this we create documentation inside the wiki.
 
 
 ### Variable access levels:
@@ -258,5 +280,3 @@ The second should be that you have components that listen to these events and do
 For example: A input system should fire a event when a key is fired. the player then responds to this and is able to move in a certain way based on that event. if it wants it can also fire a different event when it moves or some other action happens. that way another system or script can do something based on that information.
 
 Another example could be a timer where it has its own logic on when to fire a event. maybe on every second, minute or hour. it can also be told to stop or start via the outside. 
-
-
