@@ -1,96 +1,61 @@
-# Code convention
+# Git workflow conventions
 
-To keep development rapid the decision is made to keep the code convention minimal as not to disrupt the speed of development. This is also to make sure development are not foccused on the naming and rather be focussed on the structure of their code. poorly written code with perfect naming would still be poorly written code.
+This document outlines rules that each member of the team should abide by to provide a smooth development experience for everyone
 
-## Code improvement:
+## Gitflow structure:
 
-To create the best code possible use these following points alongside common sense and input from fellow teammates. these points will not only make your code more readable but also more maintainable and less coupled.  
-These points should be used either in small code parts or the development of entire features. they can provide elegant, simple and easily understandable solutions to otherwise complex problems
+We will be working with CI/CD workflow where we will try to test our project as a whole as much as possible. the plan is to have rapid development workflow and a pipeline for automated build processing. 
 
+We will have a master branch where we will have major releases pushed to
+We will have a develop branch where we will work on constantly.
 
-<ul>
-  <li><strong>DRY(Do Not Repeat Yourself):</strong> Keep repittition at a minimum</li>
- <li><strong>SOLID:</strong> Use solid principles sparingly where you see it fit to make sure your code is easier to work with.</li>
- <li><strong>Pillars of OOP:</strong> abstraction, encapsulation, inheritance, and polymorphism</li>
- <li><strong>Design patterns:</strong> These agiant can provide elegant solutions where the issues seen in your context allign with the reasoning of using a certain pattern</li>
- <li><strong>Decoupling:</strong> Make sure your code is not super hard-coded and coupled. use common decoupling practices to avoid this.</li>
- <li><strong>Ternary operator:</strong> Use this when you need `do this or else` logic with a single condition. </li>
-<li><strong>Think then code:</strong> Try to think about how you will structure your code and visualize. then you will only need to code a small amount of time.</li>
-</ul>
+seperate temporary branches will be made and deleted once no longer used.
 
+## Branch naming convention:
 
+### All branches should be lower-case
 
-## Class naming: 
+Example:
 
-Classes should always use PascalCasing
+Good: `feature/UI`
 
-## Variable naming:
+Bad: `Feature/UI`
 
-Public variables should always use PascalCasing
+### Branch names should be always PascalCase
 
-Private variables should always use underscore + camelCasing
+Example:
 
-## Relative naming:
+Good: `feature/PlayerPhysics`
 
-A class named `Player` should not have variables with the prefix of `player`
+Bad: `feature/playerPhysics` or `feature/Playerphysics`
 
-So: 
+### Branches should not include any spaces or hyphen or any unnessicary slashes after the prefix:
 
-### Bad
-```cs
-public class Player
-{
-    private float playerHealth;
-}
-```
+Good: `art/PlayerModel` 
 
+Bad: `art/Player/Model` or `art/Player-Model` or `art/Player_Model`
 
-### Good
-```cs
-public class Player
-{
-    private float _health;
-}
-```
+## Workflow
 
+### Dev workflow
+When creating a new feature a branch is needed to make since we dont want to apply changes to development directly. this branch will have the prefix of `feature/` to indicate that this is a feature
 
-## Variable access levels:
+When needing to modify something on the dev branch there should be a seperate hotfix branch on the requested change with the prefix `hotfix/`
 
-local variables should use pascalCase.
+## Artist workflow
 
-Prefer to use the attribute `[SerializeField]` instead of making a variable public.
+When adding a new asset related to Art the branch should be created with the prefix `art/`
 
-If a variable is only read prefer to make the variable `{ get; private set; }`
+When a asset needs some modifcation a branch should be made with the prefix `artfix/`
 
-If a variable is only initialized once and only read prefer to  add the `readonly` keyword
+## Scene conflicts:
 
-## Iterations:
+in each branch a duplicate scene should be made of the main scene. this temporary scene will act as a working space with the most up-to-date changes and should include any nessicary changes you might want to include.
 
-the use of for and foreach does not really matter. whoever it is preffered to use foreach since it is much more readable. if performance becomes an issue use a `for` loop. 
+when eventually merged the integration of these scenes will manually be implemented inside the mainscene by the lead developer and pushed directly to dev.
 
-If any iteration is needed to be done in a non-performance critical context consider the use of LINQ statements as these also provide much more readable code at the cost of minimal performance loss.
+These scenes should be in their respective folder of branch prefixes so feature/main-menu should have a scene in the `features` folder named mainmenu
 
-## Compiling:
+## Pull requests:
 
-Code should be compiled without errors and should not hurt the game performance in a significant way. The code should also not be able to crash the application if its not intended to crash.
-
-## Abstraction: 
-
-Abstract classes do not need a `base`. 
-Interfaces should be named using the `I` prefix 
-
-## Booleans:
-
-Booleans should be named with the `is` prefixed. so for example:
-
-isPressed, isDead, isFired etc.
-
-## Methods/functions:
-
-methods should always be PascalCase
-
-methods should also be named after their action. if a action only gets and returns a value have it be named Get.
-if a method should do something make the method name reflect the change that methods should make. 
-Make sure the methods names are not too long and try to seperate logic in seperate methods to compose your logic in a readable way.
-
-Methods also should always have brackets and not be made 1 line
+When merging a branch to development a pull request must always be made, if the branch is a feature/ or hotfix/ the lead developer should check it and approve it by checking the code and potentially playtesting. when the branch is a art/ or artfix/ the lead artist should check on it if the art is corectly implemented inside the game 
