@@ -13,7 +13,7 @@ seperate temporary branches will be made and deleted once no longer used.
 
 ## Branch naming convention:
 
-### All branches should be lower-case
+### All branch prefixes should be lower-case
 
 Example:
 
@@ -52,7 +52,7 @@ When a asset needs some modifcation a branch should be made with the prefix `art
 
 in each branch a duplicate scene should be made of the main scene. this temporary scene will act as a working space with the most up-to-date changes and should include any nessicary changes you might want to include.
 
-when eventually merged the integration of these scenes will manually be implemented inside the mainscene by the lead developer and pushed directly to dev.
+when eventually merged the integration of these scenes will manually be implemented inside the mainscene by the lead developer and pushed directly to develop.
 
 These scenes should be in their respective folder of branch prefixes so feature/main-menu should have a scene in the `features` folder named mainmenu
 
