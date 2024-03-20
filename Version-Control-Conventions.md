@@ -59,3 +59,7 @@ These scenes should be in their respective folder of branch prefixes so feature/
 ## Pull requests:
 
 When merging a branch to development a pull request must always be made, if the branch is a feature/ or hotfix/ the lead developer should check it and approve it by checking the code and potentially playtesting. when the branch is a art/ or artfix/ the lead artist should check on it if the art is corectly implemented inside the game 
+
+### Draft vs Ready for review
+
+When creating a pull request make it a `**draft pull request**` if it is not ready to be reviewed yet or its worked on. only when a pull request is ready to be reviewed can you switch it to `**ready to review**`. 
