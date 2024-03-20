@@ -1,20 +1,10 @@
 # Code convention
 
-To keep development rapid the decision is made to keep the code convention minimal as not to disrupt the speed of development. This is also to make sure development are not foccused on the naming and rather be focussed on the structure of their code. poorly written code with perfect naming would still be poorly written code.
+This document is seperated into 3 catagories:
 
-## Code improvement:
-
-To create the best code possible use these following points alongside common sense and input from fellow teammates. these points will not only make your code more readable but also more maintainable and less coupled.  
-These points should be used either in small code parts or the development of entire features. they can provide elegant, simple and easily understandable solutions to otherwise complex problems
-h
-
-<ul>
- <li><a href="https://en.wikipedia.org/wiki/Don%27t_repeat_yourself">DRY(Do Not Repeat Yourself)</a>: Keep repittition at a minimum</li>
- <li><a href="https://en.wikipedia.org/wiki/SOLID">SOLID </a>: Use solid principles sparingly where you see it fit to make sure your code is easier to work with.</li>
- <li><a href="https://www.c-sharpcorner.com/UploadFile/e6a07d/pillars-of-oop/">Pillars of OOP</a>: abstraction, encapsulation, inheritance, and polymorphism</li>
- <li><a href="https://refactoring.guru/design-patterns">Design patterns </a>: These again can provide elegant solutions where the issues seen in your context allign with the reasoning of using a certain pattern</li>
- <li><a href="https://en.wikipedia.org/wiki/Coupling_(computer_programming)#:~:text=In%20software%20engineering%2C%20coupling%20is,of%20the%20relationships%20between%20modules.&text=Coupling%20is%20usually%20contrasted%20with%20cohesion.">Decoupling </a>: Make sure your code is not super hard-coded and coupled. use common decoupling practices to avoid this.</li>
-</ul>
+* C# code conventions: Code conventions that apply specificly for C# code seperate from Unity
+* Unity code conventions: Conventions that apply when using C# with Unity
+* Design conventions: Rules that dictate the way you should code. this is to improve code quality. these should not be seen as the holy scriptures as the previous 2 conventions but best practice that should be applied where it is deemed fit
 
 ## C# Code conventions:
 
@@ -223,6 +213,310 @@ Use [SerializeField] when you want to make a value in the inspector tweakable. t
 
 ---
 ## Design conventions:
+
+### [`DRY(Do Not Repeat Yourself)`](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
+Keep repitition at a minimum, do not have double logic or try to combine logic that is being executed multiple times into a single method. 
+
+
+Bad Example:
+
+```cs
+public class SoundPlayer : Monobehaviour
+{
+    //initialization
+    private AudioSource audiosource;
+    
+    public void Start()
+    {
+        audiosource = GetComponent<AudioSource>();
+    }
+    
+    public void PlayDeathSound(AudioClip deathSound)
+    {
+        audiosource.clip = deathsound;
+        audiosource.Play();
+    }
+    
+    public void PlayJumpSound(AudioClip jumpSound)
+    {
+        audiosource.clip = jumpSound;
+        audiosource.Play();
+    }
+    
+    public void PlayMoveSound(AudioClip moveSound)
+    {
+        audiosource.clip = moveSound;
+        audiosource.Play();
+    }
+    
+}
+```
+Good Example:
+
+```cs
+public class SoundPlayer : Monobehaviour
+{
+    //initialization
+    private AudioSource audiosource;
+    
+    public void Start()
+    {
+        audiosource = GetComponent<AudioSource>();
+    }
+    
+    public void PlaySound(AudioClip clip)
+    {
+        audiosource.clip = clip;
+        audiosource.Play();
+    }
+    
+}
+```
+
+The bad example is just repeating simular logic we can squash down into 1 method that can be re-used. this saved time and headaches
+
+
+ 
+ 
+### [`SRP(Single Responsability Principle)`](https://en.wikipedia.org/wiki/Single_responsibility_principle)
+
+Classes or objects should only have one responsability and should not do 2 things. for example: a highscore system should **only** keep track of the highscore. it should not also handle UI changes or checking when to add the highscore. this can all be seperated into seperate classes or objects that have their own responsability.
+
+Example:
+
+```cs
+using System;
+
+//Calculator class only calculates and does not need to know about how to represent it to the user
+public class Calculator
+{
+    public int Add(int num1, int num2) => num1 + num2;
+
+    public int Subtract(int num1, int num2) => num1 - num2;
+
+    public int Multiply(int num1, int num2) => num1 * num2;
+
+    public double Divide(int num1, int num2)
+    {
+        if (num2 == 0) throw new DivideByZeroException("Cannot divide by zero.");
+        return (double)num1 / num2;
+    }
+}
+
+//Usage of calculator class
+public class Program
+{
+    public static void Main(string[] args)
+    {
+        Calculator calculator = new Calculator();
+
+        //Here we can see that the representation is handled outside the calculator class
+
+        Console.WriteLine("3 + 5 = " + calculator.Add(3, 5));
+        Console.WriteLine("10 - 4 = " + calculator.Subtract(10, 4));
+        Console.WriteLine("2 * 6 = " + calculator.Multiply(2, 6));
+
+        try
+        {
+            Console.WriteLine("8 / 2 = " + calculator.Divide(8, 2));
+            Console.WriteLine("4 / 0 = " + calculator.Divide(4, 0));
+        }
+        catch (DivideByZeroException ex)
+        {
+            Console.WriteLine(ex.Message);
+        }
+    }
+}
+
+```
+### [`KISS(Keep It Simple Stupid!)`](https://www.baeldung.com/cs/kiss-software-design-principle#:~:text=KISS%20stands%20for%20Keep%20It,complexity%20as%20much%20as%20possible.)
+
+Kiss means we as the programmer should always favour simplicity over complexity in our code. when creating a class or object it should not be over-engineered. this will make it a headache to work with for the original creator and others who need to maintain the code. use the simplest option to create the functionality you need. 
+
+
+
+<details>
+<summary>Here is a bad example of how to over-engineer and create very badly written code for a main menu:</summary>
+<br>
+
+```cs
+public class MainMenuUI : MonoBehaviour
+{
+    private MenuScreens _screenState = MenuScreens.RoomType;
+    private MenuScreens _gameType = MenuScreens.CreateRoom;
+
+    [SerializeField, Tooltip("This array needs to be filled with Gameobject Parents that hold the buttons")] private GameObject[] _selectables;
+    private List<Image> _buttons = new List<Image>();
+    private int _currentSelectedButton = 0;
+
+    [SerializeField, Tooltip("Updates the text that shows the player what settings has currently been selected")] private TextMeshProUGUI _selectedWeather;
+    [SerializeField, Tooltip("Is used when the code updates the bussyness of a room")] private TextMeshProUGUI[] _roomStats;
+
+    private void Start()
+    {
+        for (int i = 0; i < transform.childCount; i++)
+        {
+            transform.GetChild(i).gameObject.SetActive(false);
+        }
+
+        transform.GetChild(0).gameObject.SetActive(true);
+        SetupButtons(_screenState);
+    }
+
+    /// <summary>
+    /// Moves this scripts gameObject based on the offset of every screen element, this function will also store the buttons if they are present
+    /// </summary>
+    /// <param name="newScreen"></param>
+    private void ChangeScreen(MenuScreens newScreen)
+    {
+        if (_screenState == newScreen) return;
+
+        transform.GetChild((int)_screenState).gameObject.SetActive(false);
+        transform.GetChild((int)newScreen).gameObject.SetActive(true);
+
+        transform.GetComponent<RectTransform>().anchoredPosition = -ReturnNewOffset(newScreen);
+
+        SetupButtons(newScreen);
+        _screenState = newScreen;
+    }
+
+    /// <summary>
+    /// Returns the offset of a screen 
+    /// </summary>
+    /// <param name="newScreen"></param>
+    /// <returns></returns>
+    private Vector3 ReturnNewOffset(MenuScreens newScreen) => new Vector3(transform.GetChild((int)newScreen).GetComponent<RectTransform>().anchoredPosition.x, 0, 0);
+
+    /// <summary>
+    /// Grabs all the "buttons" : Image that are children of the _selectables[]
+    /// </summary>
+    /// <param name="newScreen"></param>
+    private void SetupButtons(MenuScreens newScreen)
+    {
+        _buttons.Clear();
+
+        for (int i = 0; i < _selectables[(int)newScreen].transform.childCount; i++)
+        {
+            if (_selectables[(int)newScreen].transform.GetChild(i).GetComponent<Image>())
+            {
+                _buttons.Add(_selectables[(int)newScreen].transform.GetChild(i).GetComponent<Image>());
+            }
+        }
+
+        if (newScreen == MenuScreens.CharacterSelection && !_buttons.Contains(transform.GetChild((int)newScreen).GetChild(2).GetComponent<Image>())) _buttons.Add(transform.GetChild((int)newScreen).GetChild(2).GetComponent<Image>());
+
+        for (int i = 0; i < _buttons.Count; i++)
+        {
+            _buttons[i].gameObject.transform.localScale = new Vector3(1, 1, 1);
+        }
+
+        _currentSelectedButton = 0;
+        _buttons[_currentSelectedButton].gameObject.transform.localScale = new Vector3(1.2f, 1.2f, 1.2f);
+    }
+
+    /// <summary>
+    /// Using the Joystick input of the VR Controller to allow the player to scroll through the different buttons
+    /// </summary>
+    /// <param name="direction"></param>
+    public void ScrollThroughButtons(float direction)
+    {
+        int previousButton = _currentSelectedButton;
+        if (direction < -0.7f) _currentSelectedButton += 1;
+        else if (direction > 0.7f) _currentSelectedButton -= 1;
+
+        if (_currentSelectedButton > _buttons.Count - 1) _currentSelectedButton = _buttons.Count - 1;
+        else if (_currentSelectedButton < 0) _currentSelectedButton = 0;
+
+        _buttons[previousButton].gameObject.transform.localScale = new Vector3(1, 1, 1);
+        _buttons[_currentSelectedButton].gameObject.transform.localScale = new Vector3(1.2f, 1.2f, 1.2f);
+    }
+
+    /// <summary>
+    /// If the player presses the "A" button, this function will try to figure out what to do based on the current Screen that is presented
+    /// and the current button the player is standing on
+    /// </summary>
+    public void SolveButtonSelected()
+    {
+        switch (_screenState)
+        {
+            case MenuScreens.RoomType:
+                if (_buttons[_currentSelectedButton].name == "Host")
+                {
+                    _gameType = MenuScreens.CreateRoom;
+                    ChangeScreen(MenuScreens.CreateRoom);
+                }
+                else if (_buttons[_currentSelectedButton].name == "Join")
+                {
+                    _gameType = MenuScreens.JoinRoom;
+                    ChangeScreen(MenuScreens.JoinRoom);
+                }
+                break;
+            case MenuScreens.CreateRoom:
+                if (_buttons[_currentSelectedButton].name == "Play") Debug.Log("Player is going to host a Game");
+                else if (_buttons[_currentSelectedButton].name == "Character Selection") ChangeScreen(MenuScreens.CharacterSelection);
+                else if (_buttons[_currentSelectedButton].name == "Global Settings") ChangeScreen(MenuScreens.GlobalSettings);
+                else if (_buttons[_currentSelectedButton].name == "Back") ChangeScreen(MenuScreens.RoomType);
+                break;
+            case MenuScreens.JoinRoom:
+                if (_buttons[_currentSelectedButton].name == "Play")
+                {
+                    RandomizeRoomStats();
+                    ChangeScreen(MenuScreens.ServerList);
+                }
+                else if (_buttons[_currentSelectedButton].name == "Character Selection") ChangeScreen(MenuScreens.CharacterSelection);
+                else if (_buttons[_currentSelectedButton].name == "Back") ChangeScreen(MenuScreens.RoomType);
+                break;
+            case MenuScreens.CharacterSelection:
+                if (_buttons[_currentSelectedButton].name == "Back")
+                {
+                    if (_gameType == MenuScreens.CreateRoom) ChangeScreen(MenuScreens.CreateRoom);
+                    else if (_gameType == MenuScreens.JoinRoom) ChangeScreen(MenuScreens.JoinRoom);
+                }
+                break;
+            case MenuScreens.GlobalSettings:
+                if (_buttons[_currentSelectedButton].name == "Back")
+                {
+                    if (_gameType == MenuScreens.CreateRoom) ChangeScreen(MenuScreens.CreateRoom);
+                    else if (_gameType == MenuScreens.JoinRoom) ChangeScreen(MenuScreens.JoinRoom);
+                }
+                else if(_buttons[_currentSelectedButton].name == "Day") _selectedWeather.text = "Current Setting: Day";
+                else if(_buttons[_currentSelectedButton].name == "Evening") _selectedWeather.text = "Current Setting: Evening";
+                else if(_buttons[_currentSelectedButton].name == "Night") _selectedWeather.text = "Current Setting: Night";
+                break;
+            case MenuScreens.ServerList:
+                if (_buttons[_currentSelectedButton].name == "Back") ChangeScreen(MenuScreens.JoinRoom);
+                else if(_buttons[_currentSelectedButton].name.StartsWith("Server") && !_buttons[_currentSelectedButton].transform.GetChild(1).GetComponent<TextMeshProUGUI>().text.StartsWith("5/5")) Debug.Log("Player is going to Join a Game");
+                break;
+        }
+    }
+
+    /// <summary>
+    /// Randomizes the bussyness of a room
+    /// </summary>
+    private void RandomizeRoomStats()
+    {
+        for (int i = 0; i < _roomStats.Length; i++)
+        {
+            _roomStats[i].text = Random.Range(0, 6) + "/5";
+        }
+    }
+}
+```
+<br>
+</details>
+
+### [`Pillars of OOP`](https://www.freecodecamp.org/news/four-pillars-of-object-oriented-programming/)
+
+These are fairly self-explanitory but here are the 4 pillars:
+* Abstraction: Hide away implementions details inside something
+* Encapsulation: Limit what code other objects can access from your object
+* Inheritance: Let one object aquire properties from another object
+* Polymorphism: the provision of a single interface to entities of different types
+
+The reason this is inside the code convention is to display its importance as a tool that can be used in the right context. not a strict rule that should be implemented everywhere. these should only be used when it provides a elegant solution to a problem. 
+
+For example: if we have a pickup that can be picked up but we need to have different implementation we can use inheritance for this. The `PickUp` base class can provide base functionality for it to be able to be picked up. any derived/concrete class can then implement its own logic on what should happen when that actually occurs.
+
 
 ### Logic & UI seperation
 
