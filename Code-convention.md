@@ -1,5 +1,3 @@
-# Code convention
-
 This document is seperated into 3 catagories:
 
 * C# code conventions: Code conventions that apply specificly for C# code seperate from Unity
