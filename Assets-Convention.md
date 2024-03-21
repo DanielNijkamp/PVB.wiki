@@ -5,6 +5,7 @@ Naming rules
 > * All naming spaces are to be written starting with a capital l letter.
 > * Anything but underscores to differ naming spaces from one another will not be allowed.
 > * All objects in the hierarchy or loose objects in 1 complete 3D model are to be named with common sense. 
+> * All naming needs to be in english
 
 [Assettype] 
 > A logical group name for a certain type of asset. _EX: 'Model', 'Texture', 'UI', 'Sound'._
