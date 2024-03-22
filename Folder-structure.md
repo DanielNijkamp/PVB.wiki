@@ -2,7 +2,7 @@ Certain files should be put in their respective folders to have a clean project 
 
 Scenes should be included in the `Scene` folder
 
-Scripts should be included in the `Scripts` folder and should in the folder belonging to the feature. scripts of 1 feature should not be in the folder of another feature
+Scripts should be included in the `Scripts` folder and should be in the folder belonging to the feature. scripts of 1 feature should not be in the folder of another feature
 
 Prefabs should be inside the `Prefab` folder
 
