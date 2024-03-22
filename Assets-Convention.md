@@ -20,7 +20,7 @@ Naming rules
 > Version of the current model _EX: 'V1', 'V2', 'V3'._
 
 Naming examples
-> * Model _ Table _ Kitchen _ V3
-> * Texture _ Plant _ 03 _ V1
-> * UI _ Mainmenu _ Playbutton _ v2
-> * Sound _Background _ 01 _ V4
+> * `Model_Table_Kitchen_V3`
+> * `Texture_Plant_03_V1`
+> * `UI_Mainmenu_Playbutton_v2`
+> * `Sound_Background_01_V4`
