@@ -22,5 +22,5 @@
 ### Naming examples
 > * `Model_Table_Kitchen_V3`
 > * `Texture_Plant_03_V1`
-> * `UI_Mainmenu_Playbutton_v2`
+> * `UI_Mainmenu_Playbutton_V2`
 > * `Sound_Background_01_V4`
