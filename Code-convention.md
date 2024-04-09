@@ -45,7 +45,7 @@ A class named `Player` should not have variables with the prefix of `player`
 
 So: 
 
-### Bad
+Bad example
 ```cs
 public class Player
 {
@@ -54,7 +54,7 @@ public class Player
 ```
 
 
-### Good
+Good example
 ```cs
 public class Player
 {
