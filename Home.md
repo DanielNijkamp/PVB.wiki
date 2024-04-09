@@ -9,7 +9,6 @@
 * [Folder structure](https://github.com/DanielNijkamp/PVB/wiki/Folder-structure)
 * [Functional design](https://github.com/DanielNijkamp/PVB/wiki/Functional-design)
 * [Persona](https://github.com/DanielNijkamp/PVB/wiki/Persona)
-* [SCRUM notes](https://github.com/DanielNijkamp/PVB/wiki/SCRUM-notes)
 * [Sketches](https://github.com/DanielNijkamp/PVB/wiki/Sketches)
 * [Styleguide & Moodboard](https://github.com/DanielNijkamp/PVB/wiki/Styleguide-&-Moodboard)
 * [Technical design](https://github.com/DanielNijkamp/PVB/wiki/Technical-design)
