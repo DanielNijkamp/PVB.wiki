@@ -53,7 +53,7 @@ We use trello to plan our sprints and keep track of everything in userstories an
 
 Here are links to documentation about every feature we have:
 
-[Features tab]()
+[Features tab](https://github.com/DanielNijkamp/PVB/wiki/Features)
 
 ### Event-based architecture
 
