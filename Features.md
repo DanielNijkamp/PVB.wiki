@@ -7,9 +7,9 @@ There is documentation per section of the team: Art and Dev. foreach individual 
 
 | [`Developers`](#developers)   | Creator   |
 |-------------|-------------|
-| [`Player Movement`](#player-movement-by-daniel-nijkamp) | Daniel Nijkamp |
-| [`Player Interaction`](#player-interaction-by-daniel-nijkamp)  | Daniel Nijkamp|
-| [`Camera System`](#camera-system-by-joao-jubitana) | Joao Jubitana|
+| [`Player Movement`](#player-movement) | Daniel Nijkamp |
+| [`Player Interaction`](#player-interaction)  | Daniel Nijkamp|
+| [`Camera System`](#camera-system) | Joao Jubitana|
 
 | [`Artists`](#artists)   | Creator   |
 |-------------|-------------|
@@ -76,6 +76,39 @@ In our movement script we update the input we recieve via events. but move our p
 | ![Movement](https://github.com/DanielNijkamp/PVB/assets/70896820/89a983bb-ebe5-4238-8b57-87e8de8bbd5f) |
 |:--:| 
 | *Raw input from Unity is transformed via the mediator and then used inside the movement script* |
+
+___
+<p align="center">End of Section</p>
+
+___
+
+### Player Interaction by Daniel Nijkamp
+
+### Info:
+
+#### Linked userstory: [`US 4`](https://trello.com/c/mk7WAEOj/13-us-04-as-player-i-want-to-have-a-player-so-that-i-can-interact-with-the-game)
+
+#### Linked Scripts: 
+
+- [`Interactable`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Player/Interaction/Interactable.cs) 
+- [`Grabable`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Player/Interaction/Grabable.cs)
+- [`Grab`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Player/Interaction/Grab.cs)
+
+### Contents
+
+<ul>
+<li><a href="#interaction">Interaction</a></li>
+<li><a href="#grabbing">Grabbing</a></li>
+<li><a href="#grabable">Grabable</a></li>
+</ul>
+
+#### Interaction
+
+#### Grabbing
+
+#### Grabable
+
+
 
 
 
