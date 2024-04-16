@@ -7,9 +7,9 @@ There is documentation per section of the team: Art and Dev. foreach individual 
 
 | [`Developers`](#developers)   | Creator   |
 |-------------|-------------|
-| [`Player Movement`](#player-movement) | Daniel Nijkamp |
-| [`Player Interaction`](#player-interaction)  | Daniel Nijkamp|
-| [`Camera System`](#camera-system) | Joao Jubitana|
+| [`Player Movement`](#player-movement-by-daniel-nijkamp) | Daniel Nijkamp |
+| [`Player Interaction`](#player-interaction-by-daniel-nijkamp)  | Daniel Nijkamp|
+| [`Camera System`](#camera-system-by-joao-jubitana) | Joao Jubitana|
 
 | [`Artists`](#artists)   | Creator   |
 |-------------|-------------|
