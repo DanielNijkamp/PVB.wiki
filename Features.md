@@ -82,6 +82,7 @@ ___
 
 ___
 
+
 ### Player Interaction by Daniel Nijkamp
 
 ### Info:
@@ -104,11 +105,36 @@ ___
 
 #### Interaction
 
+For interaction we have a way of checking if the player is near the interactable that the player is able to interact with that interactable. we have `onTriggerEnter` and `onTriggerExit` events that will be used in combination with a UI script to show the player that he can interact with the object.
+
+The onEnter and onExit events also enable and disable a `InputAction` which enable or disable the input for that interactable. making it so that you are able to interact with that interactable
+
+|![Interactable](https://github.com/DanielNijkamp/PVB/assets/70896820/acfef9a0-3a3d-4cf8-9d9b-60497b6219ea) |
+|:--:| 
+| *Interactable script seen via the inspector with debug methods that are called* |
+
 #### Grabbing
+
+We have a seperate script on the player that checks if any Grabables are nearby and are not owned by a player. it will then grab the nearest. It also has the same functionality as the interactable where it checks if objects are near and then enables the input for that object. in this case it check if any grabable are in range and enables the input to enable grabbing. 
+
+|![Grab](https://github.com/DanielNijkamp/PVB/assets/70896820/de0a71f3-3c88-49ed-ae08-da6aa084f23f) |
+|:--:| 
+| *Grab script as seen via the inspector with some events and settings* |
+
 
 #### Grabable
 
+This script is used by the grab script to notify if a object is owned and also enabled/disables physics on the object if it  has been picked up. if it has been picked up it will update its position to the player's grabPosition while being owned by someone. it also has events for if we want to activate sounds or something else
 
+|![Grabable](https://github.com/DanielNijkamp/PVB/assets/70896820/6e34db0e-ade4-4cc3-89bb-6e3392b616bd) |
+|:--:| 
+| *Grabbable as seen via the inspector* |
+
+
+___
+<p align="center">End of Section</p>
+
+___
 
 
 
