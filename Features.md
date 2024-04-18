@@ -7,9 +7,10 @@ There is documentation per section of the team: Art and Dev. foreach individual 
 
 | [`Developers`](#developers)   | Creator   |
 |-------------|-------------|
-| [`Player Movement`](#player-movement) | Daniel Nijkamp |
-| [`Player Interaction`](#player-interaction)  | Daniel Nijkamp|
-| [`Camera System`](#camera-system) | Joao Jubitana|
+| [`Player Movement`](#player-movement-by-daniel-nijkamp) | Daniel Nijkamp |
+| [`Player Interaction`](#player-interaction-by-daniel-nijkamp)  | Daniel Nijkamp|
+| [`Camera System`](#camera-system-by-joao-jubitana) | Joao Jubitana|
+| [`Sequence System`](#sequence-system-by-joao-jubitana) | Joao Jubitana |
 
 | [`Artists`](#artists)   | Creator   |
 |-------------|-------------|
@@ -142,6 +143,92 @@ This script is used by the grab script to notify if a object is owned and also e
 |![Interactivity UML](https://github.com/DanielNijkamp/PVB/assets/70896820/51976d23-a7a2-47e0-9157-98bfff8cdf81) |
 |:--:| 
 
+#
+### Camera system by Joao Jubitana
+
+### Info:
+
+#### Linked userstory: [`US 08`](https://trello.com/c/HlPC93qq/17-us-08-as-player-i-want-to-have-a-smart-camera-system-where-multiple-players-can-be-in-view-at-once-so-everyone-i-play-with-can-s)
+
+### Contents
+
+- [Cinemachine](#Cinemachine)
+#
+
+
+#### Cinemachine
+<a name = "Cinemachine"></a>
+[Cinemachine](https://unity.com/unity/features/editor/art-and-design/cinemachine) is a unity package that developers can import for a camera management system. Cinemachine has multiple options and configurations to manage your cameras in your scene without using code.<br>
+We specifically used the the [group target](https://docs.unity3d.com/Packages/com.unity.cinemachine@2.3/manual/CinemachineTargetGroup.html) function to ensure that the camera not only tracks the players but also keeps them and the level on screen.
+
+#
+
+### Sequence system by Joao Jubitana
+
+### Info:
+
+#### Linked userstory: [`US 15`](https://trello.com/c/YYSzSAne/39-us-15-as-developer-i-want-to-have-individual-components-i-can-use-to-compose-puzzles)
+
+#### Linked Scripts: 
+Base scripts <br>
+- [`Sequence manager`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Framework/Puzzles/DynamicBaseClasses/SequenceManager.cs)
+- [`Sequence item`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Framework/Puzzles/DynamicBaseClasses/SequenceItem.cs)
+<br>Implementations 
+- [`Symbol sequence manager`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Framework/Puzzles/SymbolPuzzle/SymbolSequenceManager.cs)
+- [`Symbol tile`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Framework/Puzzles/SymbolPuzzle/SymbolTile.cs)
+
+
+### Contents
+
+- [Sequence System](#SequenceSystem)
+- [Symbol item](#SymbolItem)
+
+#
+
+<a name = "SequenceSystem"></a>
+#### Sequence System 
+
+The Symbol plementations 
+[`"Symbol sequence manager"`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Framework/Puzzles/SymbolPuzzle/SymbolSequenceManager.cs)
+component is a example of the implementation of the 
+[`"Sequence manager"`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Framework/Puzzles/DynamicBaseClasses/SequenceManager.cs)
+script. In this case it is used to create  a sequence of symbols for the player to repeat in order to complete the puzzle in question.
+<br>
+
+![sequence system component](https://cdn.discordapp.com/attachments/1229166957085851658/1230160126158176256/image.png?ex=66324ee5&is=661fd9e5&hm=6529bda6f1ddbc02c15d602a0fdd1fb71e37938a32c5954ada68200ff2740050&)
+
+| Attribute |Function |
+|:--:|:--:|
+| On Solved() | This event will be called after the puzzle is completed this even will fire off to ensure that the game can continue   |
+| On Reset() | This event will be called after the the player did the puzzle wrong and should be used for elements outside of the sequence to reset  |
+
+#### Uml
+![Sequence manager](https://github.com/DanielNijkamp/PVB/assets/70643013/6447af8b-1262-48e9-a909-9edca15eb076)
+
+
+The sequence manager is a interface that can be used to implement a sequence into a puzzle.<br>
+One example of this is the Symbol sequence manager. <br>
+#
+
+<a name = "SymbolItem"></a>
+#### Sequence item
+
+The [`"Sequence item"`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Framework/Puzzles/DynamicBaseClasses/SequenceItem.cs) is a abstract class that can be inherited to handle the input of the player for the sequence system. <br>
+It will recieve a type and will then submit the given as a value to the manager script in out current cast it should give a symbol or None as a default value. In the image you can see a example of the[`"Symbol tile"`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Framework/Puzzles/SymbolPuzzle/SymbolTile.cs) class
+<br>
+
+![Sequence Item Image](https://cdn.discordapp.com/attachments/1229166957085851658/1230160278214410311/image.png?ex=66324f09&is=661fda09&hm=3eab60e3f4e42e711b5866939cc2479139b2eed12b2487ad1f5b90bbbb547e14&)
+
+| Attribute |Function |
+|:--:|:--:|
+| On Activate() | This will be called when the object is activated which should submit the value to the sequence and handle the activation of the object   |
+| Item Value | This is a dynamic type which can be set in the script when inheriting the script. This is the value that will be submitted on activation to the Sequence manager  |
+
+#### Uml
+![Sequence Item](https://github.com/DanielNijkamp/PVB/assets/70643013/f171a813-2dd3-4624-834e-3b4e327bb349)
+
+The Sequence Item class is a abstract class that can be inherited by other classes in to become a part of the sequence puzzle and be able to submit a player input to the puzzle.
+#
 
 
 ___
