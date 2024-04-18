@@ -37,6 +37,7 @@ There is documentation per section of the team: Art and Dev. foreach individual 
 <li><a href="#event-based-input">Event-based input</a></li>
 <li><a href="#world-independant-vector3">World-independant Vector3</a></li>
 <li><a href="#charachter-controller-movement">Charachter controller movement</a></li>
+<li><a href="#movement-uml">Movement UML</a></li>
 </ul>
 
 #
@@ -77,6 +78,13 @@ In our movement script we update the input we recieve via events. but move our p
 |:--:| 
 | *Raw input from Unity is transformed via the mediator and then used inside the movement script* |
 
+
+##### Movement-UML
+|![MovementUML](https://github.com/DanielNijkamp/PVB/assets/70896820/553dd059-b6d3-45fc-a0d3-9458842cbe73) |
+|:--:| 
+
+
+
 ___
 <p align="center">End of Section</p>
 
@@ -101,6 +109,7 @@ ___
 <li><a href="#interaction">Interaction</a></li>
 <li><a href="#grabbing">Grabbing</a></li>
 <li><a href="#grabable">Grabable</a></li>
+<li><a href="#interactivity-uml">Interactivity UML</a></li>
 </ul>
 
 #### Interaction
@@ -129,6 +138,12 @@ This script is used by the grab script to notify if a object is owned and also e
 |![Grabable](https://github.com/DanielNijkamp/PVB/assets/70896820/6e34db0e-ade4-4cc3-89bb-6e3392b616bd) |
 |:--:| 
 | *Grabbable as seen via the inspector* |
+
+#### Interactivity UML
+
+|![Interactivity UML](https://github.com/DanielNijkamp/PVB/assets/70896820/51976d23-a7a2-47e0-9157-98bfff8cdf81) |
+|:--:| 
+
 
 
 ___
