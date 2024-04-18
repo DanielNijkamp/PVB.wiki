@@ -80,10 +80,8 @@ In our movement script we update the input we recieve via events. but move our p
 
 
 ##### Movement-UML
-|![MovementUML](https://github.com/DanielNijkamp/PVB/assets/70896820/553dd059-b6d3-45fc-a0d3-9458842cbe73) |
+|![Movement UML](https://github.com/DanielNijkamp/PVB/assets/70896820/bdc9585a-830a-4bb8-92e5-b71de89822e6) |
 |:--:| 
-
-
 
 ___
 <p align="center">End of Section</p>
