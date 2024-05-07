@@ -234,6 +234,53 @@ The Sequence Item class is a abstract class that can be inherited by other class
 
 ### Light-Shadow-puzzle-by-jordan-ross
 
+### Info:
+
+#### Linked userstory: [`US 18`](https://trello.com/c/ohQiRLe9/71-us-18-as-a-developer-i-want-to-have-the-ability-to-move-statues-around-to-complete-a-puzzle)
+
+#### Linked Scripts: 
+
+- [`PillarManager`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/Pillars/PillarManager.cs)
+- [`Pillars`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/Pillars/Pillar.cs)
+- [`LightSequenceManager`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/LightSequencePuzzle/LightSequenceManager.cs) 
+
+### Contents
+
+<ul>
+<li><a href="#event-based-input">Event-based input</a></li>
+<li><a href="#world-independant-vector3">World-independant Vector3</a></li>
+<li><a href="#charachter-controller-movement">Charachter controller movement</a></li>
+<li><a href="#movement-uml">Movement UML</a></li>
+</ul>
+
+#
+
+#### Event-based Input
+
+For our project we wanted to have our input be event based and for that we need to use [`Unity's New Input System`](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.8/manual/index.html). This is more performant out-of-the-box since we are not polling input. it also nicely fits our event-driven design for our classes and systems. 
+
+The values recieved from the input system are a `Vector2` and we have a Movement script that takes in this vector2 and moves our player
+
+| ![MappedEvents](https://github.com/DanielNijkamp/PVB/assets/70896820/09ce0643-672d-40e6-8bf6-4ec582675f18) | 
+|:--:| 
+| *Player movement methods mapped to input events passing `CallbackContext` from which values are read from* |
+
+
+
+| ![Inputs](https://github.com/DanielNijkamp/PVB/assets/70896820/f099e949-bbf3-48e6-8e51-3ae7411b7de8) |
+|:--:| 
+| *Input map containing all input mappings of controller and keyboard* |
+
+#### World-independant Vector3
+
+Our player movement is WASD and the camera perspective is top down. we want the movement to be done equal to the camera's movement however we could have that the camera rotates or moves in different ways. using Vector3 is possible but only without rotation. Then i decided to create a mediator that takes the input from the input system and transforms it so we can move independantly from the world and camera along world vectors.
+
+We have a scriptable object named [`DirectionSettings`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/DirectionSettings.cs) where a array of [`DirectionSetting`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/DirectionSetting.cs)'s are stored. a directionSetting is a way of mapping a certain direction to a `Vector3` value. so Up can be `Vector3.Up` or `Vector3.right`. We can set a value foreach direction and save this as a setting. we can then also then switch settings if we ever needed to rotate the camera without it influencing the movement. 
+
+
+| ![DirectionSettings](https://github.com/DanielNijkamp/PVB/assets/70896820/dfa93f56-41e3-44d3-b3db-ddc095a96202)|
+|:--:| 
+| *Scriptable object where you can switch between different settings to use* |
 
 ___
 <p align="center">End of Section</p>
