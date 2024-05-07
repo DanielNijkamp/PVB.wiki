@@ -164,11 +164,12 @@ We specifically used the the [group target](https://docs.unity3d.com/Packages/co
 
 #
 
-### Sequence system by Joao Jubitana
+### Sequence system by Joao Jubitana & Jordan Ross
 
 ### Info:
 
 #### Linked userstory: [`US 15`](https://trello.com/c/YYSzSAne/39-us-15-as-developer-i-want-to-have-individual-components-i-can-use-to-compose-puzzles)
+#### Linked userstory: [`US 19`](https://trello.com/c/hQwjwP3Y/72-us-19-as-a-player-i-want-to-have-a-light-switching-puzzle-so-that-we-have-something-more-simpler-but-still-fun-to-play)
 
 #### Linked Scripts: 
 Base scripts <br>
@@ -242,12 +243,12 @@ The Sequence Item class is a abstract class that can be inherited by other class
 
 - [`PillarManager`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/Pillars/PillarManager.cs)
 - [`Pillars`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/Pillars/Pillar.cs)
-- [`LightSequenceManager`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/LightSequencePuzzle/LightSequenceManager.cs) 
 
 ### Contents
 
 <ul>
-<li><a href="#event-based-input">Event-based input</a></li>
+<li><a href="#light-shadow-pillar-puzzle">Light-shadow-pillar-puzzle</a></li>
+
 <li><a href="#world-independant-vector3">World-independant Vector3</a></li>
 <li><a href="#charachter-controller-movement">Charachter controller movement</a></li>
 <li><a href="#movement-uml">Movement UML</a></li>
@@ -255,11 +256,9 @@ The Sequence Item class is a abstract class that can be inherited by other class
 
 #
 
-#### Event-based Input
+#### light shadow pillar puzzle
 
-For our project we wanted to have our input be event based and for that we need to use [`Unity's New Input System`](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.8/manual/index.html). This is more performant out-of-the-box since we are not polling input. it also nicely fits our event-driven design for our classes and systems. 
-
-The values recieved from the input system are a `Vector2` and we have a Movement script that takes in this vector2 and moves our player
+For our puzzle we wanted to use pillar objects to be able to be picked up and moved around, in order to put the puzzle pieces called pillars into the right places. When all the pillar pieces are put into the right places they will be locked there to show the player that they found the right place. When the pillar gets locked in place it also rotates to the right direction to match the shape of the cirkel. If all four of the puzzle pieces are put in the right place they make a cirkel togheter.
 
 | ![MappedEvents](https://github.com/DanielNijkamp/PVB/assets/70896820/09ce0643-672d-40e6-8bf6-4ec582675f18) | 
 |:--:| 
@@ -273,9 +272,7 @@ The values recieved from the input system are a `Vector2` and we have a Movement
 
 #### World-independant Vector3
 
-Our player movement is WASD and the camera perspective is top down. we want the movement to be done equal to the camera's movement however we could have that the camera rotates or moves in different ways. using Vector3 is possible but only without rotation. Then i decided to create a mediator that takes the input from the input system and transforms it so we can move independantly from the world and camera along world vectors.
-
-We have a scriptable object named [`DirectionSettings`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/DirectionSettings.cs) where a array of [`DirectionSetting`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/DirectionSetting.cs)'s are stored. a directionSetting is a way of mapping a certain direction to a `Vector3` value. so Up can be `Vector3.Up` or `Vector3.right`. We can set a value foreach direction and save this as a setting. we can then also then switch settings if we ever needed to rotate the camera without it influencing the movement. 
+put in explanation:
 
 
 | ![DirectionSettings](https://github.com/DanielNijkamp/PVB/assets/70896820/dfa93f56-41e3-44d3-b3db-ddc095a96202)|
