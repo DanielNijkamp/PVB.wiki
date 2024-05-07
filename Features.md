@@ -232,7 +232,7 @@ The Sequence Item class is a abstract class that can be inherited by other class
 #
 
 
-###Light-Shadow-puzzle-by-jordan-ross
+### Light-Shadow-puzzle-by-jordan-ross
 
 
 ___
