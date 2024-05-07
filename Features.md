@@ -260,6 +260,8 @@ The Sequence Item class is a abstract class that can be inherited by other class
 
 For our puzzle we wanted to use pillar objects to be able to be picked up and moved around, in order to put the puzzle pieces called pillars into the right places. When all the pillar pieces are put into the right places they will be locked there to show the player that they found the right place. When the pillar gets locked in place it also rotates to the right direction to match the shape of the cirkel. If all four of the puzzle pieces are put in the right place they make a cirkel togheter. Once the cirkel is completely filled with shadows then the puzzle is completed and the players can move on to the next level. 
 
+The Pillar script is used to communicate with the puzzle pieces and to lock positions of the pieces once they got into an Ontrigger event. Now that the puzzle piece (pillar) is put into the right position the script makes sure to rotate the pillar into the right direction to prevent the cirkel not being filled completely. The pillars can be moved around with the help of the grabable script. during the moving around the pillars will rotate with the direction of the players this is why the pillar script puts the rotation back in the right way once the puzzle piece is put into the right place.
+
 ![pillar script](https://github.com/DanielNijkamp/PVB/assets/70896941/f8e1318d-2a47-44ee-bc0e-aa436df52931)
 
 
