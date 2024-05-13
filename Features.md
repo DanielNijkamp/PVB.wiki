@@ -271,9 +271,9 @@ The Pillar script is used to communicate with the puzzle pieces and to lock posi
 |:--:| 
 | *Pillar Manager script shows when the event is called* |
 
-#### World-independant Vector3
+#### PillarManager inspector explanation
 
-put in explanation:
+Using all four puzzle pieces in the list, when all these pieces are assigned then the script checks if the pieces are alligned on there correct positons this is checked togheter with the Pillar script from earlier. Once all the pieces are in place the OnCompletion event gets triggered followed by the door annimation to allow the player to switch to the next level in the game.
 
 
 ![pillar manager](https://github.com/DanielNijkamp/PVB/assets/70896941/db7f8fea-489b-4934-b564-b1a877033097)
