@@ -242,7 +242,7 @@ The Sequence Item class is a abstract class that can be inherited by other class
 #### Linked Scripts: 
 
 - [`PillarManager`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/Pillars/PillarManager.cs)
-- [`Pillars`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/Pillars/Pillar.cs)
+- [`Pillar`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/Pillars/Pillar.cs)
 
 ### Contents
 
@@ -265,22 +265,20 @@ The Pillar script is used to communicate with the puzzle pieces and to lock posi
 ![pillar script](https://github.com/DanielNijkamp/PVB/assets/70896941/f8e1318d-2a47-44ee-bc0e-aa436df52931)
 
 
+| *PillarManager script* |
 
-| *Player movement methods mapped to input events passing `CallbackContext` from which values are read from* |
-
-
-| ![Inputs](https://github.com/DanielNijkamp/PVB/assets/70896820/f099e949-bbf3-48e6-8e51-3ae7411b7de8) |
+![pillar manager script](https://github.com/DanielNijkamp/PVB/assets/70896941/fa770c14-91b7-4945-a460-723d85586189)
 |:--:| 
-| *Input map containing all input mappings of controller and keyboard* |
+| *Pillar Manager script shows when the event is called* |
 
 #### World-independant Vector3
 
 put in explanation:
 
 
-| ![DirectionSettings](https://github.com/DanielNijkamp/PVB/assets/70896820/dfa93f56-41e3-44d3-b3db-ddc095a96202)|
+![pillar manager](https://github.com/DanielNijkamp/PVB/assets/70896941/db7f8fea-489b-4934-b564-b1a877033097)
 |:--:| 
-| *Scriptable object where you can switch between different settings to use* |
+| *Assigned list of all the pillars ( puzzle pievces ) followed by the completion events* |
 
 ___
 <p align="center">End of Section</p>
