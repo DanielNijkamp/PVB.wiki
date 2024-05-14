@@ -233,7 +233,7 @@ The Sequence Item class is a abstract class that can be inherited by other class
 #
 
 
-### Light-Shadow-puzzle-by-jordan-ross
+### Light Shadow puzzle by Jordan Ross
 
 ### Info:
 
@@ -249,8 +249,6 @@ The Sequence Item class is a abstract class that can be inherited by other class
 <ul>
 <li><a href="#light-shadow-pillar-puzzle">Light-shadow-pillar-puzzle</a></li>
 
-<li><a href="#world-independant-vector3">World-independant Vector3</a></li>
-<li><a href="#charachter-controller-movement">Charachter controller movement</a></li>
 <li><a href="#movement-uml">Movement UML</a></li>
 </ul>
 
