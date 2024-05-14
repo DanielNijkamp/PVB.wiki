@@ -248,11 +248,9 @@ The Sequence Item class is a abstract class that can be inherited by other class
 
 <ul>
 <li><a href="#light-shadow-pillar-puzzle">Light-shadow-pillar-puzzle</a></li>
-
+<li><a href="#PillarManager-inspector-explanation">PillarManager inspector explanation</a></li>
 <li><a href="#pillars-uml">Pillars UML</a></li>
 </ul>
-
-#
 
 #### light shadow pillar puzzle
 
@@ -278,7 +276,7 @@ Using all four puzzle pieces in the list, when all these pieces are assigned the
 |:--:| 
 | *Assigned list of all the pillars ( puzzle pievces ) followed by the completion events* |
 
-### Pillars UML
+### PillarManager UML
 
 ![Blank diagram](https://github.com/DanielNijkamp/PVB/assets/70896941/bd50ab00-bbd6-47fb-be0a-73689693c090)
 
