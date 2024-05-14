@@ -249,7 +249,7 @@ The Sequence Item class is a abstract class that can be inherited by other class
 <ul>
 <li><a href="#light-shadow-pillar-puzzle">Light-shadow-pillar-puzzle</a></li>
 <li><a href="#PillarManager-inspector-explanation">PillarManager inspector explanation</a></li>
-<li><a href="#pillars-uml">Pillars UML</a></li>
+<li><a href="#PillarManager-UML">PillarManager UML</a></li>
 </ul>
 
 #### light shadow pillar puzzle
