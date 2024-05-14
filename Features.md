@@ -278,7 +278,7 @@ Using all four puzzle pieces in the list, when all these pieces are assigned the
 
 ### PillarManager UML
 
-![Blank diagram](https://github.com/DanielNijkamp/PVB/assets/70896941/bd50ab00-bbd6-47fb-be0a-73689693c090)
+![Blank diagram (1)](https://github.com/DanielNijkamp/PVB/assets/70896941/fd06f5f1-925d-4295-8b7e-349ad0586229)
 |:--:| 
 
 ___
