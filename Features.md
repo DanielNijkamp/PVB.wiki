@@ -279,6 +279,7 @@ Using all four puzzle pieces in the list, when all these pieces are assigned the
 ### PillarManager UML
 
 ![Blank diagram](https://github.com/DanielNijkamp/PVB/assets/70896941/bd50ab00-bbd6-47fb-be0a-73689693c090)
+|:--:| 
 
 ___
 <p align="center">End of Section</p>
