@@ -249,7 +249,7 @@ The Sequence Item class is a abstract class that can be inherited by other class
 <ul>
 <li><a href="#light-shadow-pillar-puzzle">Light-shadow-pillar-puzzle</a></li>
 
-<li><a href="#movement-uml">Movement UML</a></li>
+<li><a href="#pillars-uml">Pillars UML</a></li>
 </ul>
 
 #
@@ -260,9 +260,9 @@ For our puzzle we wanted to use pillar objects to be able to be picked up and mo
 
 The Pillar script is used to communicate with the puzzle pieces and to lock positions of the pieces once they got into an Ontrigger event. Now that the puzzle piece (pillar) is put into the right position the script makes sure to rotate the pillar into the right direction to prevent the cirkel not being filled completely. The pillars can be moved around with the help of the grabable script. during the moving around the pillars will rotate with the direction of the players this is why the pillar script puts the rotation back in the right way once the puzzle piece is put into the right place.
 
+
 ![pillar script](https://github.com/DanielNijkamp/PVB/assets/70896941/f8e1318d-2a47-44ee-bc0e-aa436df52931)
-
-
+|:--:| 
 | *PillarManager script* |
 
 ![pillar manager script](https://github.com/DanielNijkamp/PVB/assets/70896941/fa770c14-91b7-4945-a460-723d85586189)
@@ -277,6 +277,8 @@ Using all four puzzle pieces in the list, when all these pieces are assigned the
 ![pillar manager](https://github.com/DanielNijkamp/PVB/assets/70896941/db7f8fea-489b-4934-b564-b1a877033097)
 |:--:| 
 | *Assigned list of all the pillars ( puzzle pievces ) followed by the completion events* |
+
+### Pillars UML
 
 ___
 <p align="center">End of Section</p>
