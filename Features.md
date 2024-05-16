@@ -10,7 +10,7 @@ There is documentation per section of the team: Art and Dev. foreach individual 
 | [`Player Movement`](#player-movement-by-daniel-nijkamp) | Daniel Nijkamp |
 | [`Player Interaction`](#player-interaction-by-daniel-nijkamp)  | Daniel Nijkamp|
 | [`Camera System`](#camera-system-by-joao-jubitana) | Joao Jubitana|
-| [`Sequence System`](#Sequence-system-by-Joao-Jubitana-&-Jordan-Ross) | Joao Jubitana & Jordan Ross |
+| [`Sequence System`](#Sequence-system-by-Joao-Jubitana-and-Jordan-Ross) | Joao Jubitana & Jordan Ross |
 | [`Light Shadow Puzzle System`](#Light-Shadow-puzzle-by-jordan-ross) | Jordan Ross|
 
 | [`Artists`](#artists)   | Creator   |
@@ -164,7 +164,7 @@ We specifically used the the [group target](https://docs.unity3d.com/Packages/co
 
 #
 
-### Sequence system by Joao Jubitana & Jordan Ross
+### Sequence system by Joao Jubitana and Jordan Ross
 
 ### Info:
 
