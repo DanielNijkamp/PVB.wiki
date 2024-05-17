@@ -57,7 +57,7 @@ We want our game to be a light-hearted experience that is not only for a small g
 
 ### Game Idea
 
-Our game idea is to have a jungle-themed dungeon crawler game that uses lights as the puzzle mechanic where 2 players need to solve puzzles using lights in various ways to get treasure at the end. the players need to work together as rooms are split up into 2 sections where the players are seperated and need to communicate to solve the puzzle.
+Our game idea is to have a jungle-themed dungeon crawler game that uses lights as the puzzle mechanic where 2 players need to solve puzzles using lights in various ways to get treasure at the end. the players need to work together as rooms are split up into 2 sections where the players are seperated and need to work together to solve the puzzle. with this approach we can reinforce teamwork for the players.
 
 ### Unique selling point
 
@@ -88,14 +88,31 @@ We have several puzzles where light is used to solve it. most of them are also a
 <details>
 <summary>Puzzle 1: Lights/Shadow</summary>
 
-This puzzle is about having a light on one side of the room and a wall with a outline on the other side. the idea is to move pillars where with the pillars you can create a shadow. each pillar has just a piece of the image thats needed to complete so you have to figure out how to oriente the pillars in such a way that it makes a complete image. both players have different pillars they need to move on their side of the room so they need to work together to make a complete image:
+This puzzle is about having a light on one side of the room and a wall with a outline on the other side. The idea is to move pillars where with the pillars you can create a shadow. each pillar has just a piece of the image thats needed to complete so you have to figure out how to oriente the pillars in such a way that it makes a complete image. Both players have different pillars they need to move on their side of the room so they need to work together to make a complete image:
 
 <img src="https://github.com/DanielNijkamp/PVB/assets/70896820/2cd46ff2-7c37-4d64-b8ed-ca7b92e21ef9" width="500" heigh="500"></img>
 </details>
 
+<details>
+<summary> Puzzle 2: Lights matching </summary>
 
+This puzzle is all about communication between the players and working together. For this puzzle, there will be a set of buttons in both rooms. The goal is for all the buttons to be turned on. The catch is that by pressing one button, you also affect other buttons. The buttons will be toggled in the sense that by pressing one, the affected buttons will either turn off or on.
 
+<img src="https://github.com/DanielNijkamp/PVB/assets/70643013/6bc3f20c-2660-4cb3-9bd4-d8a8b7edc6cd" width="500" heigh="500"></img>
+</details>
 
+<details> 
+<summary> Puzzle 3: Pressure plates</summary> 
+
+For this puzzle the goal was to make it tricky for the players. The goal for the players is to complete a sequence together by stepping on the correct pressure plates in order. Each side of the room has different pressure plates that don't show the icon on it at first. The player then has to shine the light on the tile for them to see what icon is on the plate. This can also become more challenging by using either timers.
+
+<img src="https://github.com/DanielNijkamp/PVB/assets/70643013/281f7d15-3a35-43f2-843b-da5a299a8075" width="500" heigh="500"></img>
+</details>
+
+<details> 
+<summary> Puzzle 4: Pillars Puzzle</summary>
+For the pillar puzzle The goal for the players to redirect a light to one point. 
+Note: maak deze af
 
 
 
