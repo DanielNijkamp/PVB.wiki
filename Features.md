@@ -11,6 +11,7 @@ There is documentation per section of the team: Art and Dev. foreach individual 
 | [`Player Interaction`](#player-interaction-by-daniel-nijkamp)  | Daniel Nijkamp|
 | [`Camera System`](#camera-system-by-joao-jubitana) | Joao Jubitana|
 | [`Sequence System`](#Sequence-system-by-Joao-Jubitana-and-Jordan-Ross) | Joao Jubitana & Jordan Ross |
+| [`Light Matching Sequence System`](#Light-Matching-Sequence-System-by-Jordan-Ross) | Jordan Ross|
 | [`Light Shadow Puzzle System`](#Light-Shadow-puzzle-by-jordan-ross) | Jordan Ross|
 
 | [`Artists`](#artists)   | Creator   |
@@ -173,19 +174,14 @@ We specifically used the the [group target](https://docs.unity3d.com/Packages/co
 
 #### Linked Scripts: 
 Base scripts <br>
-- [`Sequence manager`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Framework/Puzzles/DynamicBaseClasses/SequenceManager.cs)
-- [`Sequence item`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Framework/Puzzles/DynamicBaseClasses/SequenceItem.cs)
+- [`Sequence manager`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/LightSequencePuzzle/LightSequenceManager.cs)
 <br>Implementations 
-- [`Symbol sequence manager`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Framework/Puzzles/SymbolPuzzle/SymbolSequenceManager.cs)
 - [`Symbol tile`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Framework/Puzzles/SymbolPuzzle/SymbolTile.cs)
-
 
 ### Contents
 
 - [Sequence System](#SequenceSystem)
 - [Symbol item](#SymbolItem)
-
-#
 
 <a name = "SequenceSystem"></a>
 #### Sequence System 
@@ -280,6 +276,30 @@ Using all four puzzle pieces in the list, when all these pieces are assigned the
 
 ![Blank diagram (1)](https://github.com/DanielNijkamp/PVB/assets/70896941/fd06f5f1-925d-4295-8b7e-349ad0586229)
 |:--:| 
+
+
+
+### Light Matching Sequence System
+
+### Info:
+
+#### Linked userstory: [`US 18`](https://trello.com/c/ohQiRLe9/71-us-18-as-a-developer-i-want-to-have-the-ability-to-move-statues-around-to-complete-a-puzzle)
+
+#### Linked Scripts: 
+
+- [`PillarManager`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/Pillars/PillarManager.cs)
+- [`Pillar`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/Pillars/Pillar.cs)
+
+### Contents
+
+<ul>
+<li><a href="#light-shadow-pillar-puzzle">Light-shadow-pillar-puzzle</a></li>
+<li><a href="#PillarManager-inspector-explanation">PillarManager inspector explanation</a></li>
+<li><a href="#PillarManager-UML">PillarManager UML</a></li>
+</ul>
+
+#### light sequence button puzzle
+
 
 ___
 <p align="center">End of Section</p>
