@@ -279,7 +279,7 @@ Using all four puzzle pieces in the list, when all these pieces are assigned the
 
 
 
-### Light Matching Sequence System
+### Light Matching Sequence System by Jordan Ross
 
 ### Info:
 
