@@ -295,13 +295,17 @@ Using all four puzzle pieces in the list, when all these pieces are assigned the
 
 <ul>
 <li><a href="#light-sequence-button-puzzle">Light-sequence-button-puzzle</a></li>
-<li><a href="#PillarManager-inspector-explanation">PillarManager inspector explanation</a></li>
-<li><a href="#PillarManager-UML">PillarManager UML</a></li>
+<li><a href="#Activating-buttons-explanation">Activating-buttons-explanation</a></li>
 </ul>
 
 ### light sequence button puzzle
 
 The light sequence button puzzle uses 8 different buttons across a split room. The 2 players have to work together to find the right combination of buttons and activate the buttons in the right sequence this way all the buttons light up and the puzzle is then finished. The difficult part off this puzzle is that every button disables another button or more buttons, so you actually need to work together to find the right combination to solve this puzzle.
+
+
+### Activating-buttons-explanation
+
+To activate all the buttons in the split room we made an toggable script this way we can toggle the toggleble class instances, this way we have a network of toggleble buttons and when the right sequence is toggled it will call the ontoggle event on all the toggleble objects listed in it's targets array. Then the ontoggle event is called and the door is opened to the next area. To showcase when an button is toggled or not we simpily used a material that we turn on or off when the button is toggled on or off. The material is glowing which helps to illustrate more clearly if you activated the button, when all the buttons light up then the puzzle is complete. This part is done in the Toggleable script that works together with the ObjectToggler script.
 
 ___
 <p align="center">End of Section</p>
