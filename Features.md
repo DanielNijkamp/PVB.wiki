@@ -11,8 +11,8 @@ There is documentation per section of the team: Art and Dev. foreach individual 
 | [`Player Interaction`](#player-interaction-by-daniel-nijkamp)  | Daniel Nijkamp|
 | [`Camera System`](#camera-system-by-joao-jubitana) | Joao Jubitana|
 | [`Sequence System`](#Sequence-system-by-Joao-Jubitana-and-Jordan-Ross) | Joao Jubitana & Jordan Ross |
-| [`Light Matching Sequence System`](#Light-Matching-Sequence-System-by-Jordan-Ross) | Jordan Ross|
 | [`Light Shadow Puzzle System`](#Light-Shadow-puzzle-by-jordan-ross) | Jordan Ross|
+| [`Light Matching Sequence System`](#Light-Matching-Sequence-System-by-Jordan-Ross) | Jordan Ross|
 
 | [`Artists`](#artists)   | Creator   |
 |-------------|-------------|
