@@ -248,7 +248,7 @@ The Sequence Item class is a abstract class that can be inherited by other class
 <li><a href="#PillarManager-UML">PillarManager UML</a></li>
 </ul>
 
-#### light shadow pillar puzzle
+### light shadow pillar puzzle
 
 For our puzzle we wanted to use pillar objects to be able to be picked up and moved around, in order to put the puzzle pieces called pillars into the right places. When all the pillar pieces are put into the right places they will be locked there to show the player that they found the right place. When the pillar gets locked in place it also rotates to the right direction to match the shape of the cirkel. If all four of the puzzle pieces are put in the right place they make a cirkel togheter. Once the cirkel is completely filled with shadows then the puzzle is completed and the players can move on to the next level. 
 
@@ -287,19 +287,21 @@ Using all four puzzle pieces in the list, when all these pieces are assigned the
 
 #### Linked Scripts: 
 
-- [`PillarManager`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/Pillars/PillarManager.cs)
-- [`Pillar`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/Pillars/Pillar.cs)
+- [`LightSequenceManager`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/LightSequencePuzzle/LightSequenceManager.cs)
+- [`Toggleable`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/LightSequencePuzzle/Toggleable.cs)
+- [`ObjectToggler`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/LightSequencePuzzle/ObjectToggler.cs)
 
 ### Contents
 
 <ul>
-<li><a href="#light-shadow-pillar-puzzle">Light-shadow-pillar-puzzle</a></li>
+<li><a href="#light-sequence-button-puzzle">Light-sequence-button-puzzle</a></li>
 <li><a href="#PillarManager-inspector-explanation">PillarManager inspector explanation</a></li>
 <li><a href="#PillarManager-UML">PillarManager UML</a></li>
 </ul>
 
-#### light sequence button puzzle
+### light sequence button puzzle
 
+The light sequence button puzzle uses 8 different buttons across a split room. The 2 players have to work together to find the right combination of buttons and activate the buttons in the right sequence this way all the buttons light up and the puzzle is then finished. The difficult part off this puzzle is that every button disables another button or more buttons, so you actually need to work together to find the right combination to solve this puzzle.
 
 ___
 <p align="center">End of Section</p>
