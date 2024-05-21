@@ -111,8 +111,8 @@ For this puzzle the goal was to make it tricky for the players. The goal for the
 
 <details> 
 <summary> Puzzle 4: Pillars Puzzle</summary>
-For the pillar puzzle The goal for the players to redirect a light to one point. 
-Note: maak deze af
+For the pillar puzzle The goal for the players to redirect a light to one point. To redirect light both players have to turn pillars that will change the direction of a beam of light. The way this can become challenging is by adding obstacles to block the beam and force the players to work together by bouncing the beam from one half of the room to the other half.
 
-
+<img src="https://github.com/DanielNijkamp/PVB/assets/70643013/3ad9b311-b812-473b-857e-843f03000d29" width="500" heigh="500"></img>
+</details>
 
