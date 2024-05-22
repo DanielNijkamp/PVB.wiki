@@ -69,6 +69,10 @@ We decided to start with a small game scope initially and allow it to be extende
 
 ### Gameplay flow
 
+The gameloop consist of a start menu followed by two game levels after you press play, once you finish both levels you will recieve an end game screen and be send back to the main menu. It is also possible to lose once you lose the player is then being send back to the main menu and can try from the start again. We made a flowchart below to visualize the game loop of our puzzle game.
+
+![uml and flowchart project edit version](https://github.com/DanielNijkamp/PVB/assets/70896941/d3f9ff47-8346-4462-9fe5-96672a1adb72)
+
 The gameplay flow will be as follows:
 
 <ul>
@@ -78,16 +82,6 @@ The gameplay flow will be as follows:
 <li>Once completed they can enter a hallway. the game will only progress once all players step into the hallway</li>
 <li>This loop continues until the players reach the vault where they will be awarded treasure</li>
 </ul>
-
-### Game Mechanics
-
-
-### Game Loop
-
-The gameloop consist of a start menu followed by two game levels after you press play, once you finish both levels you will recieve an end game screen and be send back to the main menu. It is also possible to lose once you lose the player is then being send back to the main menu and can try from the start again. We made a flowchart below to visualize the game loop of our puzzle game.
-
-![uml and flowchart project edit version](https://github.com/DanielNijkamp/PVB/assets/70896941/d3f9ff47-8346-4462-9fe5-96672a1adb72)
-
 
 #### Puzzles
 
