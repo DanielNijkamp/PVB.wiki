@@ -13,8 +13,6 @@ Each feature includes the name of the developer(s) that worked on it, linked use
 | [`Sequence System`](#Sequence-system-by-Joao-Jubitana-and-Jordan-Ross) | Joao Jubitana & Jordan Ross |
 | [`Light Shadow Puzzle System`](#Light-Shadow-puzzle-by-jordan-ross) | Jordan Ross|
 | [`Light Matching Sequence System`](#Light-Matching-Sequence-System-by-Jordan-Ross) | Jordan Ross|
-| [`Lose Condition`](#Lose-Condition-by-Jordan-Ross) | Jordan Ross|
-
 
 
 ## Developers
