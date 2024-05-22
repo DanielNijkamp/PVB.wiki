@@ -280,7 +280,7 @@ Using all four puzzle pieces in the list, when all these pieces are assigned the
 
 ### Info:
 
-#### Linked userstory: [`US 18`](https://trello.com/c/ohQiRLe9/71-us-18-as-a-developer-i-want-to-have-the-ability-to-move-statues-around-to-complete-a-puzzle)
+#### [Linked userstory: [`US 18`](https://trello.com/c/ohQiRLe9/71-us-18-as-a-developer-i-want-to-have-the-ability-to-move-statues-around-to-complete-a-puzzle)](https://trello.com/c/hQwjwP3Y/72-us-19-as-a-player-i-want-to-have-a-light-switching-puzzle-so-that-we-have-something-more-simpler-but-still-fun-to-play)
 
 #### Linked Scripts: 
 
@@ -293,6 +293,7 @@ Using all four puzzle pieces in the list, when all these pieces are assigned the
 <ul>
 <li><a href="#light-sequence-button-puzzle">Light-sequence-button-puzzle</a></li>
 <li><a href="#Activating-buttons-explanation">Activating-buttons-explanation</a></li>
+<li><a href="#Light-Sequence-Manager-Inspector</a></li>
 </ul>
 
 ### light sequence button puzzle
@@ -303,6 +304,23 @@ The light sequence button puzzle uses 8 different buttons across a split room. T
 ### Activating buttons explanation
 
 To activate all the buttons in the split room we made an toggable script this way we can toggle the toggleble class instances, this way we have a network of toggleble buttons and when the right sequence is toggled it will call the ontoggle event on all the toggleble objects listed in it's targets array. Then the ontoggle event is called and the door is opened to the next area. To showcase when an button is toggled or not we simpily used a material that we turn on or off when the button is toggled on or off. The material is glowing which helps to illustrate more clearly if you activated the button, when all the buttons light up then the puzzle is complete. This part is done in the Toggleable script that works together with the ObjectToggler script.
+
+### Light Sequence Manager Inspector
+
+![image](https://github.com/DanielNijkamp/PVB/assets/70896941/dd90c113-b045-4df7-a1ef-d9e5f5b0ea9c)
+
+The light sequence manager is used to complete events using the event manager from the script and connecting the proper events in the unity inspector. These events make sure that the lights buttons work properly and can be turned on and off. When the light sequence puzzle is finished the animations will be played of the doors and once the players move through the doors the main camera's change their positions to the next puzzle game. This is all done in the inspector using Unity events.
+
+![light sequence manager script](https://github.com/DanielNijkamp/PVB/assets/70896941/25077f1c-630b-43cb-8475-4adad18d4db4)
+|:--:| 
+| *Light sequence manager script shows how the objects are being toggled* |
+
+
+![Object toggler](https://github.com/DanielNijkamp/PVB/assets/70896941/55fe6152-7e60-4664-8980-ae1864fe6529)
+|:--:| 
+| *Object toggler script changes the IsActive states and changes the two materials to showcase the button is turned on* |
+
+
 
 
 ___
