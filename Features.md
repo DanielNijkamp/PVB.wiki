@@ -307,25 +307,6 @@ The light sequence button puzzle uses 8 different buttons across a split room. T
 To activate all the buttons in the split room we made an toggable script this way we can toggle the toggleble class instances, this way we have a network of toggleble buttons and when the right sequence is toggled it will call the ontoggle event on all the toggleble objects listed in it's targets array. Then the ontoggle event is called and the door is opened to the next area. To showcase when an button is toggled or not we simpily used a material that we turn on or off when the button is toggled on or off. The material is glowing which helps to illustrate more clearly if you activated the button, when all the buttons light up then the puzzle is complete. This part is done in the Toggleable script that works together with the ObjectToggler script.
 
 
-
-### Lose Condition by Jordan Ross
-
-### Info:
-
-#### Linked userstory: [`US 18`](https://trello.com/c/ohQiRLe9/71-us-18-as-a-developer-i-want-to-have-the-ability-to-move-statues-around-to-complete-a-puzzle)
-
-#### Linked Scripts: 
-
-- [`LightSequenceManager`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/LightSequencePuzzle/LightSequenceManager.cs)
-- [`Toggleable`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/LightSequencePuzzle/Toggleable.cs)
-- [`ObjectToggler`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/LightSequencePuzzle/ObjectToggler.cs)
-
-### Contents
-
-<ul>
-<li><a href="#light-sequence-button-puzzle">Light-sequence-button-puzzle</a></li>
-<li><a href="#Activating-buttons-explanation">Activating-buttons-explanation</a></li>
-</ul>
 ___
 <p align="center">End of Section</p>
 
