@@ -13,6 +13,7 @@ There is documentation per section of the team: Art and Dev. foreach individual 
 | [`Sequence System`](#Sequence-system-by-Joao-Jubitana-and-Jordan-Ross) | Joao Jubitana & Jordan Ross |
 | [`Light Shadow Puzzle System`](#Light-Shadow-puzzle-by-jordan-ross) | Jordan Ross|
 | [`Light Matching Sequence System`](#Light-Matching-Sequence-System-by-Jordan-Ross) | Jordan Ross|
+| [`Lose Condition`](#Lose-Condition-by-Jordan-Ross) | Jordan Ross|
 
 | [`Artists`](#artists)   | Creator   |
 |-------------|-------------|
@@ -306,6 +307,10 @@ The light sequence button puzzle uses 8 different buttons across a split room. T
 ### Activating-buttons-explanation
 
 To activate all the buttons in the split room we made an toggable script this way we can toggle the toggleble class instances, this way we have a network of toggleble buttons and when the right sequence is toggled it will call the ontoggle event on all the toggleble objects listed in it's targets array. Then the ontoggle event is called and the door is opened to the next area. To showcase when an button is toggled or not we simpily used a material that we turn on or off when the button is toggled on or off. The material is glowing which helps to illustrate more clearly if you activated the button, when all the buttons light up then the puzzle is complete. This part is done in the Toggleable script that works together with the ObjectToggler script.
+
+
+
+### Lose Condition by Jordan Ross
 
 ___
 <p align="center">End of Section</p>
