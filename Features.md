@@ -15,8 +15,6 @@ There is documentation per section of the team: Art and Dev. foreach individual 
 | [`Light Matching Sequence System`](#Light-Matching-Sequence-System-by-Jordan-Ross) | Jordan Ross|
 | [`Lose Condition`](#Lose-Condition-by-Jordan-Ross) | Jordan Ross|
 
-| [`Artists`](#artists)   | Creator   |
-|-------------|-------------|
 
 
 ## Developers
@@ -29,11 +27,11 @@ There is documentation per section of the team: Art and Dev. foreach individual 
 
 #### Linked Scripts: 
 
-- [`Direction`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Direction.cs)
-- [`DirectionMediator`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/DirectionMediator.cs)
-- [`DirectionSetting`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/DirectionSetting.cs) 
-- [`DirectionSettings`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/DirectionSettings.cs)
-- [`Movement`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Movement.cs)
+- [`Direction`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Movement/Direction.cs)
+- [`DirectionMediator`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Movement/DirectionMediator.cs)
+- [`DirectionSetting`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Movement/DirectionSetting.cs) 
+- [`DirectionSettings`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Movement/DirectionSettings.cs)
+- [`Movement`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Movement/Movement.cs)
 
 ### Contents
 
