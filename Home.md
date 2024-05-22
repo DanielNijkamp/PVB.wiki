@@ -8,7 +8,5 @@
 * [Features](https://github.com/DanielNijkamp/PVB/wiki/Features)
 * [Folder structure](https://github.com/DanielNijkamp/PVB/wiki/Folder-structure)
 * [Functional design](https://github.com/DanielNijkamp/PVB/wiki/Functional-design)
-* [Styleguide & Moodboard](https://github.com/DanielNijkamp/PVB/wiki/Styleguide-&-Moodboard)
 * [Technical design](https://github.com/DanielNijkamp/PVB/wiki/Technical-design)
-* [Usertest footage](https://github.com/DanielNijkamp/PVB/wiki/Usertest-footage)
 * [Version control conventions](https://github.com/DanielNijkamp/PVB/wiki/Version-Control-Conventions)
