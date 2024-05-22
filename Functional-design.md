@@ -81,6 +81,12 @@ The gameplay flow will be as follows:
 
 ### Game Mechanics
 
+
+#### Game Loop
+
+![uml and flowchart project edit version](https://github.com/DanielNijkamp/PVB/assets/70896941/d3f9ff47-8346-4462-9fe5-96672a1adb72)
+
+
 #### Puzzles
 
 We have several puzzles where light is used to solve it. most of them are also a shared puzzle where the players are split up into 2 sections with a glass wall in between them.
