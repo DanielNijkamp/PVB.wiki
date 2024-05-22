@@ -2,7 +2,7 @@
 
 This document is to show off each feature that has been made in the team. this first section provided a structured way to navigate this page.
 
-There is documentation per section of the team: Art and Dev. foreach individual feature is also displayed who created it. 
+Each feature includes the name of the developer(s) that worked on it, linked userstories, links to scripts in github and explanation about the feature itself including a UML. 
 
 
 | [`Developers`](#developers)   | Creator   |
