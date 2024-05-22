@@ -312,6 +312,22 @@ To activate all the buttons in the split room we made an toggable script this wa
 
 ### Lose Condition by Jordan Ross
 
+### Info:
+
+#### Linked userstory: [`US 18`](https://trello.com/c/ohQiRLe9/71-us-18-as-a-developer-i-want-to-have-the-ability-to-move-statues-around-to-complete-a-puzzle)
+
+#### Linked Scripts: 
+
+- [`LightSequenceManager`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/LightSequencePuzzle/LightSequenceManager.cs)
+- [`Toggleable`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/LightSequencePuzzle/Toggleable.cs)
+- [`ObjectToggler`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/LightSequencePuzzle/ObjectToggler.cs)
+
+### Contents
+
+<ul>
+<li><a href="#light-sequence-button-puzzle">Light-sequence-button-puzzle</a></li>
+<li><a href="#Activating-buttons-explanation">Activating-buttons-explanation</a></li>
+</ul>
 ___
 <p align="center">End of Section</p>
 
