@@ -297,6 +297,7 @@ Using all four puzzle pieces in the list, when all these pieces are assigned the
 <li><a href="#Light-Sequence-Manager-Inspector</a></li>
 </ul>
 
+
 ### light sequence button puzzle
 
 The light sequence button puzzle uses 8 different buttons across a split room. The 2 players have to work together to find the right combination of buttons and activate the buttons in the right sequence this way all the buttons light up and the puzzle is then finished. The difficult part off this puzzle is that every button disables another button or more buttons, so you actually need to work together to find the right combination to solve this puzzle.
@@ -323,6 +324,9 @@ The light sequence manager is used to complete events using the event manager fr
 | *Object toggler script changes the IsActive states and changes the two materials to showcase the button is turned on* |
 
 
+![light sequence manager inspector](https://github.com/DanielNijkamp/PVB/assets/70896941/1f6ef87e-164d-4dae-b578-83b68ba560bd)
+|:--:| 
+| *Object toggler script changes the IsActive states and changes the two materials to showcase the button is turned on* |
 
 
 ___
