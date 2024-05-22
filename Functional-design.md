@@ -82,7 +82,9 @@ The gameplay flow will be as follows:
 ### Game Mechanics
 
 
-#### Game Loop
+### Game Loop
+
+The gameloop consist of a start menu followed by two game levels after you press play, once you finish both levels you will recieve an end game screen and be send back to the main menu. It is also possible to lose once you lose the player is then being send back to the main menu and can try from the start again. We made a flowchart below to visualize the game loop of our puzzle game.
 
 ![uml and flowchart project edit version](https://github.com/DanielNijkamp/PVB/assets/70896941/d3f9ff47-8346-4462-9fe5-96672a1adb72)
 
