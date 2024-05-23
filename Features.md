@@ -322,6 +322,7 @@ The Sequence Item class is a abstract class that can be inherited by other class
 #
 
 
+
 ### Light Shadow puzzle by Jordan Ross
 
 ### Info:
@@ -371,6 +372,10 @@ Using all four puzzle pieces in the list, when all these pieces are assigned the
 |:--:| 
 
 
+___
+<p align="center">End of Section</p>
+
+___
 
 ### Light Matching Sequence by Jordan Ross
 
@@ -427,6 +432,11 @@ The light sequence manager is used to complete events using the event manager fr
 ### UML
 
 
+___
+<p align="center">End of Section</p>
+
+___
+
 ### Lose Condition by Jordan Ross
 
 ### Info:
@@ -458,6 +468,4 @@ ___
 <p align="center">End of Section</p>
 
 ___
-
-
 
