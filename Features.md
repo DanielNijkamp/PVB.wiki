@@ -336,21 +336,28 @@ The light sequence manager is used to complete events using the event manager fr
 
 ### Info:
 
-#### Linked userstory: [`US 18`](https://trello.com/c/ohQiRLe9/71-us-18-as-a-developer-i-want-to-have-the-ability-to-move-statues-around-to-complete-a-puzzle)
+#### Linked userstory: [`US 24`](https://trello.com/c/pdLPQIkh/107-us-24-as-a-developer-i-want-to-have-a-lose-condition-in-the-game-so-that-the-game-has-some-competition)
 
 #### Linked Scripts: 
 
-- [`LightSequenceManager`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/LightSequencePuzzle/LightSequenceManager.cs)
-- [`Toggleable`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/LightSequencePuzzle/Toggleable.cs)
-- [`ObjectToggler`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/LightSequencePuzzle/ObjectToggler.cs)
+- [`Timer`](https://github.com/DanielNijkamp/PVB/blob/feature/LoseCondition/Assets/Scripts/UI/UI%20Script/Timer.cs)
 
 ### Contents
 
 <ul>
-<li><a href="#light-sequence-button-puzzle">Light-sequence-button-puzzle</a></li>
-<li><a href="#Activating-buttons-explanation">Activating-buttons-explanation</a></li>
+<li><a href="#Lose-Condition-Timer">Lose-Condition-Timer</a></li>
 </ul>
 
+
+### Lose Condition Timer
+
+I made a simple countdown timer as a lose condition for our game, I thought this was fitting for our puzzle based game because this way the players actually have a purpose to finish the puzzle in time instead of feeling repeditive because there is no rush. When the timer passes five minutes the numbers turn red and the players gets transported to the main menu and can try again. If the player finishes the puzzle in time and passes through the door the next puzzle will start and the timer will be reset giving the players 5 min time for the next puzzle too.
+
+![timer script](https://github.com/DanielNijkamp/PVB/assets/70896941/34cbefee-caca-4c3b-8529-d1a2f4aa7a65)
+|:--:| 
+| *Countdown timer script with reset function to work properly with the two puzzles in game* |
+
+### UML
 
 ___
 <p align="center">End of Section</p>
