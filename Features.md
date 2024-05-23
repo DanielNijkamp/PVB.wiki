@@ -211,6 +211,12 @@ ___
 
 #### Linked userstory: [`US 17`](https://trello.com/c/8Yppsxvp/63-us-17-as-a-developer-i-want-to-have-a-working-gameplay-flow-so-the-player-can-play-from-start-to-finish)
 
+#### Contents:
+
+- Corridor
+- Player Teleporter
+- Corridor & Player Teleporter UML
+
 #### Linked Scripts: 
 
 - [`Corridor`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Gameflow/Corridor.cs)
@@ -233,6 +239,14 @@ Once the corridor has signaled to move to the next puzzle it will call the telep
 | ![PlayerTeleporter](https://github.com/DanielNijkamp/PVB/assets/70896820/89782d50-b2b2-462a-bfbd-aebee7abb851) | 
 |:--:| 
 | *Internal logic showing that the players are smoothly moved to the next position* |
+
+#### Corridor & Player Teleporter UML
+
+
+| ![Blank diagram (1)](https://github.com/DanielNijkamp/PVB/assets/70896820/44fc7b68-c5da-46ff-bd74-e627c0eeb26c) | 
+|:--:| 
+| |
+
 
 ___
 <p align="center">End of Section</p>
