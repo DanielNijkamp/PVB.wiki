@@ -461,7 +461,7 @@ ___
 
 I made a simple countdown timer as a lose condition for our game, I thought this was fitting for our puzzle based game because this way the players actually have a purpose to finish the puzzle in time instead of feeling repeditive because there is no rush. When the timer passes five minutes the numbers turn red and the players gets transported to the main menu and can try again. If the player finishes the puzzle in time and passes through the door the next puzzle will start and the timer will be reset giving the players 5 min time for the next puzzle too.
 
-![timer script](https://github.com/DanielNijkamp/PVB/assets/70896941/34cbefee-caca-4c3b-8529-d1a2f4aa7a65)
+![fixed timer script ss](https://github.com/DanielNijkamp/PVB/assets/70896941/78c49d0c-794a-4f02-a761-bec3fb8f675c)
 |:--:| 
 | *Countdown timer script with reset function to work properly with the two puzzles in game* |
 
