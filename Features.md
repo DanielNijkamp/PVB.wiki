@@ -454,7 +454,7 @@ ___
 
 <ul>
 <li><a href="#Lose-Condition-Timer">Lose-Condition-Timer</a></li>
-<li><a href="#uml">UML</a></li>
+<li><a href="#uml-Lose-Condition">UML-Lose-Condition</a></li>
 </ul>
 
 ### Lose Condition Timer
@@ -465,7 +465,7 @@ I made a simple countdown timer as a lose condition for our game, I thought this
 |:--:| 
 | *Countdown timer script with reset function to work properly with the two puzzles in game* |
 
-### UML
+### UML Lose Condition
 
 ![UML Timer](https://github.com/DanielNijkamp/PVB/assets/70896941/42f05a47-a103-4583-8135-8171fa31ba0d)
 
