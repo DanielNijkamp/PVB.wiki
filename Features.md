@@ -381,8 +381,6 @@ Using all four puzzle pieces in the list, when all these pieces are assigned the
 
 ![Blank diagram (1)](https://github.com/DanielNijkamp/PVB/assets/70896941/fd06f5f1-925d-4295-8b7e-349ad0586229)
 |:--:| 
-
-
 ___
 <p align="center">End of Section</p>
 
@@ -394,7 +392,6 @@ ___
 
 #### [Linked userstory: [`US 19`](https://trello.com/c/hQwjwP3Y/72-us-19-as-a-player-i-want-to-have-a-light-switching-puzzle-so-that-we-have-something-more-simpler-but-still-fun-to-play)
 
-
 #### Linked Scripts: 
 
 - [`LightSequenceManager`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Puzzles/LightSequencePuzzle/LightSequenceManager.cs)
@@ -404,33 +401,31 @@ ___
 ### Contents
 
 <ul>
-<li><a href="#light-sequence-button-puzzle">Light-sequence-button-puzzle</a></li>
-<li><a href="#Activating-buttons-explanation">Activating-buttons-explanation</a></li>
-<li><a href="#Light-Sequence-Manager-Inspector</a></li>
+<li><a href="#light-matching-sequence-by-jordan-ross">Light Matching Sequence by Jordan Ross</a></li>
+<li><a href="#activating-buttons-explanation">Activating buttons explanation</a></li>
+<li><a href="#light-sequence-manager-inspector">Light Sequence Manager Inspector</a></li>
+<li><a href="#uml">UML</a></li>
 </ul>
 
 ### Light Matching Sequence by Jordan Ross
 
-The light sequence button puzzle uses 8 different buttons across a split room. The 2 players have to work together to find the right combination of buttons and activate the buttons in the right sequence this way all the buttons light up and the puzzle is then finished. The difficult part off this puzzle is that every button disables another button or more buttons, so you actually need to work together to find the right combination to solve this puzzle.
-
+The light sequence button puzzle uses 8 different buttons across a split room. The 2 players have to work together to find the right combination of buttons and activate the buttons in the right sequence this way all the buttons light up and the puzzle is then finished. The difficult part of this puzzle is that every button disables another button or more buttons, so you actually need to work together to find the right combination to solve this puzzle.
 
 ### Activating buttons explanation
 
-To activate all the buttons in the split room we made an toggable script this way we can toggle the toggleble class instances, this way we have a network of toggleble buttons and when the right sequence is toggled it will call the ontoggle event on all the toggleble objects listed in it's targets array. Then the ontoggle event is called and the door is opened to the next area. To showcase when an button is toggled or not we simpily used a material that we turn on or off when the button is toggled on or off. The material is glowing which helps to illustrate more clearly if you activated the button, when all the buttons light up then the puzzle is complete. This part is done in the Toggleable script that works together with the ObjectToggler script.
+To activate all the buttons in the split room, we made a toggleable script. This way we can toggle the Toggleable class instances, creating a network of toggleable buttons. When the right sequence is toggled, it will call the OnToggle event on all the toggleable objects listed in its targets array. Then the OnToggle event is called, and the door is opened to the next area. To showcase when a button is toggled or not, we simply used a material that we turn on or off when the button is toggled on or off. The material is glowing, which helps to illustrate more clearly if you activated the button. When all the buttons light up, the puzzle is complete. This part is done in the Toggleable script that works together with the ObjectToggler script.
 
 ### Light Sequence Manager Inspector
 
-The light sequence manager is used to complete events using the event manager from the script and connecting the proper events in the unity inspector. These events make sure that the lights buttons work properly and can be turned on and off. When the light sequence puzzle is finished the animations will be played of the doors and once the players move through the doors the main camera's change their positions to the next puzzle game. This is all done in the inspector using Unity events.
+The light sequence manager is used to complete events using the event manager from the script and connecting the proper events in the Unity inspector. These events make sure that the lights buttons work properly and can be turned on and off. When the light sequence puzzle is finished, the animations will be played of the doors, and once the players move through the doors, the main cameras change their positions to the next puzzle game. This is all done in the inspector using Unity events.
 
 ![light sequence manager script](https://github.com/DanielNijkamp/PVB/assets/70896941/25077f1c-630b-43cb-8475-4adad18d4db4)
 |:--:| 
 | *Light sequence manager script shows how the objects are being toggled* |
 
-
 ![Object toggler](https://github.com/DanielNijkamp/PVB/assets/70896941/55fe6152-7e60-4664-8980-ae1864fe6529)
 |:--:| 
 | *object toggler script* |
-
 
 ![light sequence manager inspector](https://github.com/DanielNijkamp/PVB/assets/70896941/1f6ef87e-164d-4dae-b578-83b68ba560bd)
 |:--:| 
@@ -459,8 +454,8 @@ ___
 
 <ul>
 <li><a href="#Lose-Condition-Timer">Lose-Condition-Timer</a></li>
+<li><a href="#uml">UML</a></li>
 </ul>
-
 
 ### Lose Condition Timer
 
@@ -478,4 +473,3 @@ ___
 <p align="center">End of Section</p>
 
 ___
-
