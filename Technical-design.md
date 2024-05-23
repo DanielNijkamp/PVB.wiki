@@ -14,7 +14,7 @@ We decided to work in `Unity engine (2022.3.19f1)` and subsiquently use `C#` as 
 
 The lead dev decided to add some packages to improve the speed of development or something that would be handy in the long run:
 
-* [`Riderflow`](https://www.jetbrains.com/riderflow/): Overal usefull tool for Unity, includes in-editor script editor, labeling in scene, and some other tools
+* [`Riderflow`](https://www.jetbrains.com/riderflow/): Overal usefull tool for Unity (on the surface), includes in-editor script editor, labeling in scene, and some other tools. Altough not recommended in team projects due to instability
 * [`CineMachine`](https://unity.com/unity/features/editor/art-and-design/cinemachine): Popular and usefull camera tool.
 * [`NaughtyAttributes`](https://assetstore.unity.com/packages/tools/utilities/naughtyattributes-129996): Extended use inside the editor which is nice to enforce a specific behaviour.
 * [`TextMeshPro`](https://docs.unity3d.com/Manual/com.unity.textmeshpro.html): Package for extending UI,
