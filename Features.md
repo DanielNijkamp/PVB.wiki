@@ -333,9 +333,6 @@ It will recieve a type and will then submit the given as a value to the manager 
 ![Sequence Item](https://github.com/DanielNijkamp/PVB/assets/70643013/f171a813-2dd3-4624-834e-3b4e327bb349)
 
 The Sequence Item class is a abstract class that can be inherited by other classes in to become a part of the sequence puzzle and be able to submit a player input to the puzzle.
-#
-
-
 
 ### Light Shadow puzzle by Jordan Ross
 
@@ -391,7 +388,7 @@ ___
 
 ___
 
-### Light Matching Sequence by Jordan Ross
+### Light Matching Sequence System by Jordan Ross
 
 ### Info:
 
