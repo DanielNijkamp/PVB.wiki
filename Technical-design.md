@@ -45,10 +45,6 @@ We use trello to plan our sprints and keep track of everything in userstories an
 
 ## Development
 
-### Gameplay flow
-
-//explanation + flowchart
-
 ### Features
 
 Here are links to documentation about every feature we have:
@@ -122,10 +118,6 @@ Here is a script that uses events cleverly:
 
 We really only need to focus on the Move and Rotate methods that are called via unity's new input system. they will retrive the vector 2 and store it inside this object where it then can be used inside the FixedUpdate. the movement should not be event-based but the input to create that movement can be event-based
 
-
-### Conditional collision
-
-For collision when using layers we use the exclude layers feature of rigidbodies and colliders to make objects only collide with what they have to. which in our case is usually always the player.
 
 
 
