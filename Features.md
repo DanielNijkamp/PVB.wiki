@@ -413,7 +413,7 @@ ___
 </ul>
 
 
-### light sequence button puzzle
+### Light Matching Sequence by Jordan Ross
 
 The light sequence button puzzle uses 8 different buttons across a split room. The 2 players have to work together to find the right combination of buttons and activate the buttons in the right sequence this way all the buttons light up and the puzzle is then finished. The difficult part off this puzzle is that every button disables another button or more buttons, so you actually need to work together to find the right combination to solve this puzzle.
 
@@ -424,7 +424,12 @@ To activate all the buttons in the split room we made an toggable script this wa
 
 ### Light Sequence Manager Inspector
 
+uhefuehfehfuehfu
+
+
 ![image](https://github.com/DanielNijkamp/PVB/assets/70896941/dd90c113-b045-4df7-a1ef-d9e5f5b0ea9c)
+|:--:| 
+| *Light sequence manager script shows how the objects are being toggled* |
 
 
 The light sequence manager is used to complete events using the event manager from the script and connecting the proper events in the unity inspector. These events make sure that the lights buttons work properly and can be turned on and off. When the light sequence puzzle is finished the animations will be played of the doors and once the players move through the doors the main camera's change their positions to the next puzzle game. This is all done in the inspector using Unity events.
