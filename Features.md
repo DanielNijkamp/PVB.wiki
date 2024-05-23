@@ -417,12 +417,6 @@ The light sequence manager is used to complete events using the event manager fr
 
 ### UML
 
-___
-<p align="center">End of Section</p>
-
-___
-
-
 
 ### Lose Condition by Jordan Ross
 
