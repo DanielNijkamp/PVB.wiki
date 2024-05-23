@@ -421,14 +421,6 @@ To activate all the buttons in the split room we made an toggable script this wa
 
 ### Light Sequence Manager Inspector
 
-uhefuehfehfuehfu
-
-
-![image](https://github.com/DanielNijkamp/PVB/assets/70896941/dd90c113-b045-4df7-a1ef-d9e5f5b0ea9c)
-|:--:| 
-| *Light sequence manager script shows how the objects are being toggled* |
-
-
 The light sequence manager is used to complete events using the event manager from the script and connecting the proper events in the unity inspector. These events make sure that the lights buttons work properly and can be turned on and off. When the light sequence puzzle is finished the animations will be played of the doors and once the players move through the doors the main camera's change their positions to the next puzzle game. This is all done in the inspector using Unity events.
 
 ![light sequence manager script](https://github.com/DanielNijkamp/PVB/assets/70896941/25077f1c-630b-43cb-8475-4adad18d4db4)
