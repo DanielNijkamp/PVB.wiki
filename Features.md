@@ -455,7 +455,7 @@ ___
 
 ### Info:
 
-#### Linked userstory: [`US 24`](https://trello.com/c/pdLPQIkh/107-us-24-as-a-developer-i-want-to-have-a-lose-condition-in-the-game-so-that-the-game-has-some-competition)
+#### Linked userstory: [`US 25`](https://trello.com/c/pdLPQIkh/107-us-25-as-a-developer-i-want-to-have-a-lose-condition-in-the-game-so-that-the-game-has-some-competition)
 
 #### Linked Scripts: 
 
