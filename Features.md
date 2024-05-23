@@ -12,7 +12,7 @@ Each feature includes the name of the developer(s) that worked on it, linked use
 | [`Camera System`](#camera-system-by-joao-jubitana) | Joao Jubitana|
 | [`Sequence System`](#Sequence-system-by-Joao-Jubitana-and-Jordan-Ross) | Joao Jubitana & Jordan Ross |
 | [`Light Shadow Puzzle System`](#Light-Shadow-puzzle-by-jordan-ross) | Jordan Ross|
-| [`Light Matching Sequence System`](#Light-Matching-Sequence-System-by-Jordan-Ross) | Jordan Ross|
+| [`Light Matching Sequence`](#Light-Matching-Sequence-by-Jordan-Ross) | Jordan Ross|
 
 
 ## Developers
@@ -276,7 +276,7 @@ Using all four puzzle pieces in the list, when all these pieces are assigned the
 
 
 
-### Light Matching Sequence System by Jordan Ross
+### Light Matching Sequence by Jordan Ross
 
 ### Info:
 
