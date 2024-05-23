@@ -445,6 +445,7 @@ The light sequence manager is used to complete events using the event manager fr
 
 ### UML
 
+![UML Sequence Manager](https://github.com/DanielNijkamp/PVB/assets/70896941/6bbbdb51-03c2-4cd9-a587-5073f088381a)
 
 ___
 <p align="center">End of Section</p>
