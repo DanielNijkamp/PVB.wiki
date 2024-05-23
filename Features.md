@@ -5,43 +5,71 @@ This document is to show off each feature that has been made in the team. this f
 Each feature includes the name of the developer(s) that worked on it, linked userstories, links to scripts in github and explanation about the feature itself including a UML. 
 
 
-| [`Developers`](#developers)   | Creator   |
+| Feature   | Creator   |
 |-------------|-------------|
-| [`Player Movement`](#player-movement-by-daniel-nijkamp) | Daniel Nijkamp |
-| [`Player Interaction`](#player-interaction-by-daniel-nijkamp)  | Daniel Nijkamp|
+| [`Player`](#player-by-daniel-nijkamp) | Daniel Nijkamp |
+| [`Testing tools`](#testing-tools-by-daniel-nijkamp)  | Daniel Nijkamp|
+| [`Gameflow`](#gameflow-by-daniel-nijkamp-and-joao-jubitana)  | Daniel Nijkamp & Joao Jubitana |
 | [`Camera System`](#camera-system-by-joao-jubitana) | Joao Jubitana|
 | [`Sequence System`](#Sequence-system-by-Joao-Jubitana-and-Jordan-Ross) | Joao Jubitana & Jordan Ross |
 | [`Light Shadow Puzzle System`](#Light-Shadow-puzzle-by-jordan-ross) | Jordan Ross|
-| [`Light Matching Sequence`](#Light-Matching-Sequence-by-Jordan-Ross) | Jordan Ross|
+| [`Light Matching Sequence System`](#Light-Matching-Sequence-System-by-Jordan-Ross) | Jordan Ross|
 | [`Lose Condition`](#Lose-Condition-by-Jordan-Ross) | Jordan Ross|
 
+___
+<p align="center">End of Section</p>
 
-## Developers
+___
 
-### Player Movement by Daniel Nijkamp
 
-### Info:
+### Player by Daniel Nijkamp
+
+### Info: 
+
+This feature has multiple sections each with their own explanation
 
 #### Linked userstory: [`US 4`](https://trello.com/c/mk7WAEOj/13-us-04-as-player-i-want-to-have-a-player-so-that-i-can-interact-with-the-game)
 
 #### Linked Scripts: 
 
-- [`Direction`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Movement/Direction.cs)
-- [`DirectionMediator`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Movement/DirectionMediator.cs)
-- [`DirectionSetting`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Movement/DirectionSetting.cs) 
-- [`DirectionSettings`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Movement/DirectionSettings.cs)
-- [`Movement`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Movement/Movement.cs)
+- Movement: 
+  - [`Direction`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Movement/Direction.cs)
+  - [`DirectionMediator`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Movement/DirectionMediator.cs)
+  - [`DirectionSetting`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Movement/DirectionSetting.cs) 
+  - [`DirectionSettings`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Movement/DirectionSettings.cs)
+  - [`Movement`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Movement/Movement.cs)
+  
+- Interaction:
+  - [`Interactor`](#) 
+  - [`Interactable`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Player/Interaction/Interactable.cs) 
+  - [`Grabable`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Player/Interaction/Grabable.cs)
+  - [`Grab`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Player/Interaction/Grab.cs)
+
+- Player Manager:
+  - [`Player Manager`](#)
 
 ### Contents
 
-<ul>
-<li><a href="#event-based-input">Event-based input</a></li>
-<li><a href="#world-independant-vector3">World-independant Vector3</a></li>
-<li><a href="#charachter-controller-movement">Charachter controller movement</a></li>
-<li><a href="#movement-uml">Movement UML</a></li>
-</ul>
+- [`Movement`](#movement):
+  - [Event-based input](#event-based-input)
+  - [World-independant Vector3](#world-independant-vector3)
+  - [Charachter controller movement](#charachter-controller-movement)
+  - [Movement UML](#movement-uml)
+- [`Interaction`](#interaction):
+  - [Interaction](#interaction)
+  - [Grabbing](#grabbing)
+  - [Grabable](#grabable)
+  - [Interactivity UML](#interactivity-uml)
+- [`Player Manager`](#playermanager):
+   - [Input handling](#input-handling)
+   - [Player Spawning](#player-spawning)
+- [`Animation`](#animation):
+  - [Animations](#animations)
+  - [Layer blending](#layer-blending)
+  - [Avatar masks](#avatar-masks)
 
-#
+
+### Movement
 
 #### Event-based Input
 
@@ -84,32 +112,6 @@ In our movement script we update the input we recieve via events. but move our p
 |![Movement UML](https://github.com/DanielNijkamp/PVB/assets/70896820/bdc9585a-830a-4bb8-92e5-b71de89822e6) |
 |:--:| 
 
-___
-<p align="center">End of Section</p>
-
-___
-
-
-### Player Interaction by Daniel Nijkamp
-
-### Info:
-
-#### Linked userstory: [`US 4`](https://trello.com/c/mk7WAEOj/13-us-04-as-player-i-want-to-have-a-player-so-that-i-can-interact-with-the-game)
-
-#### Linked Scripts: 
-
-- [`Interactable`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Player/Interaction/Interactable.cs) 
-- [`Grabable`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Player/Interaction/Grabable.cs)
-- [`Grab`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Player/Interaction/Grab.cs)
-
-### Contents
-
-<ul>
-<li><a href="#interaction">Interaction</a></li>
-<li><a href="#grabbing">Grabbing</a></li>
-<li><a href="#grabable">Grabable</a></li>
-<li><a href="#interactivity-uml">Interactivity UML</a></li>
-</ul>
 
 #### Interaction
 
@@ -143,7 +145,91 @@ This script is used by the grab script to notify if a object is owned and also e
 |![Interactivity UML](https://github.com/DanielNijkamp/PVB/assets/70896820/51976d23-a7a2-47e0-9157-98bfff8cdf81) |
 |:--:| 
 
-#
+___
+<p align="center">End of Section</p>
+
+___
+
+### Testing tools by Daniel Nijkamp
+
+### Info
+
+### Contents
+
+- Debugger
+- Input Debugger
+- Transition
+- Tooling UML
+
+#### Debugger
+
+Since most of our game uses UnityEvents we sometimes want to debug if a event is fired. for this i created a super simple script so we avoid having `Debug.logs` or `prints` in our code. if we have a event we can drag our debugger into it and call the Log method with a string as parameter. we can do all of this in the inspector instead of via our code. 
+
+| ![Debugger](https://github.com/DanielNijkamp/PVB/assets/70896820/622d4cd0-1c94-44f4-b166-c3c96a706a7b) | 
+|:--:| 
+| *Simple implementation of the debugger.* |
+
+| ![DebuggerExample](https://github.com/DanielNijkamp/PVB/assets/70896820/73229dc9-3467-419c-ab79-f4c6c9dd8dbe) | 
+|:--:| 
+| *Example of the debugger being used to log when the player joins and leaves.* |
+
+
+#### Input Debugger
+
+We might want to debug some methods when we press a button, for this we have the input debugger. in the inspector we can create a new input action where we can assign any button from Unity's input system. then we have also have a event where we can drag into a method to call once that input action is called. 
+
+| ![InputDebugger](https://github.com/DanielNijkamp/PVB/assets/70896820/98cd03a0-59cd-429a-817a-3a87ded22293) | 
+|:--:| 
+| *View in inspector showing that we can create key-event bindings and assign methods in those events.* |
+
+#### Transition
+
+An issue we had is we wanted to call methods in a delayed order. but to have this for multiple objects and with hard-coded IEnumerators seemed inpractical. so i created a transition script where you can create multiple steps that hold UnityEvents that can all be called in order with a delay between each of them. in the inspector you can assign to each event what methods to call and the interval value (how long to wait in between steps)
+
+| ![Transition](https://github.com/DanielNijkamp/PVB/assets/70896820/dc9cd320-3c13-4482-81f5-b1e7c125bca4) | 
+|:--:| 
+| *Transition has interval and steps which are events that have methods to call.* |
+
+___
+<p align="center">End of Section</p>
+
+___
+
+
+### Gameflow by Daniel Nijkamp and Joao Jubitana
+
+### Info:
+
+#### Linked userstory: [`US 17`](https://trello.com/c/8Yppsxvp/63-us-17-as-a-developer-i-want-to-have-a-working-gameplay-flow-so-the-player-can-play-from-start-to-finish)
+
+#### Linked Scripts: 
+
+- [`Corridor`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Gameflow/Corridor.cs)
+- [`Player Teleporter`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Gameflow/PlayerTeleporter.cs)
+
+#### Corridor
+
+We have the corridor prefab that will act as the transition object from puzzle to puzzle. the corridor script inherits from EventTrigger and checks how many players are nearby and if all players are nearby it will transition them to the next puzzle. 
+
+| ![corridor](https://github.com/DanielNijkamp/PVB/assets/70896820/a1860d4c-50c1-4955-abd7-43a04b8df8c1) | 
+|:--:| 
+| *Corridor script viewed from the inspector.* |
+
+The corridor script also uses the Transition script to make the processes of moving between level smoother by doing this in steps instead of everything instantly. 
+
+#### Player teleporter
+
+Once the corridor has signaled to move to the next puzzle it will call the teleport method on the PlayerTeleporter to move the players to the next position, previously we would instantly teleport the player instantly but that was too sudden on the eyes. so now we have that they move smoothly to the next position.
+
+| ![PlayerTeleporter](https://github.com/DanielNijkamp/PVB/assets/70896820/89782d50-b2b2-462a-bfbd-aebee7abb851) | 
+|:--:| 
+| *Internal logic showing that the players are smoothly moved to the next position* |
+
+___
+<p align="center">End of Section</p>
+
+___
+
 ### Camera system by Joao Jubitana
 
 ### Info:
@@ -330,6 +416,11 @@ The light sequence manager is used to complete events using the event manager fr
 | *Object toggler script changes the IsActive states and changes the two materials to showcase the button is turned on* |
 
 ### UML
+
+___
+<p align="center">End of Section</p>
+
+___
 
 
 
