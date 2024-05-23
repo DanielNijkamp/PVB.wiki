@@ -404,7 +404,7 @@ ___
 <li><a href="#light-matching-sequence-by-jordan-ross">Light Matching Sequence by Jordan Ross</a></li>
 <li><a href="#activating-buttons-explanation">Activating buttons explanation</a></li>
 <li><a href="#light-sequence-manager-inspector">Light Sequence Manager Inspector</a></li>
-<li><a href="#uml">UML</a></li>
+<li><a href="#uml-Sequence-Manager">UML-Sequence-Manager</a></li>
 </ul>
 
 ### Light Matching Sequence by Jordan Ross
@@ -431,7 +431,7 @@ The light sequence manager is used to complete events using the event manager fr
 |:--:| 
 | *Object toggler script changes the IsActive states and changes the two materials to showcase the button is turned on* |
 
-### UML
+### UML Sequence Manager
 
 ![UML Sequence Manager](https://github.com/DanielNijkamp/PVB/assets/70896941/6bbbdb51-03c2-4cd9-a587-5073f088381a)
 
