@@ -346,8 +346,6 @@ component is a example of the implementation of the
 script. In this case it is used to create  a sequence of symbols for the player to repeat in order to complete the puzzle in question.
 <br>
 
-![sequence system component](https://cdn.discordapp.com/attachments/1229166957085851658/1230160126158176256/image.png?ex=66324ee5&is=661fd9e5&hm=6529bda6f1ddbc02c15d602a0fdd1fb71e37938a32c5954ada68200ff2740050&)
-
 | Attribute |Function |
 |:--:|:--:|
 | On Solved() | This event will be called after the puzzle is completed this even will fire off to ensure that the game can continue   |
@@ -367,8 +365,6 @@ One example of this is the Symbol sequence manager. <br>
 The [`"Sequence item"`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Framework/Puzzles/DynamicBaseClasses/SequenceItem.cs) is a abstract class that can be inherited to handle the input of the player for the sequence system. <br>
 It will recieve a type and will then submit the given as a value to the manager script in out current cast it should give a symbol or None as a default value. In the image you can see a example of the[`"Symbol tile"`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Framework/Puzzles/SymbolPuzzle/SymbolTile.cs) class
 <br>
-
-![Sequence Item Image](https://cdn.discordapp.com/attachments/1229166957085851658/1230160278214410311/image.png?ex=66324f09&is=661fda09&hm=3eab60e3f4e42e711b5866939cc2479139b2eed12b2487ad1f5b90bbbb547e14&)
 
 | Attribute |Function |
 |:--:|:--:|
