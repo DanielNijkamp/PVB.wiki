@@ -40,14 +40,14 @@ This feature has multiple sections each with their own explanation
   - [`Movement`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Movement/Movement.cs)
   
 - Interaction:
-  - [`Interactor`](#) 
+  - [`Interactor`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Interaction/Interactor.cs) 
   - [`Interactable`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Player/Interaction/Interactable.cs) 
   - [`Grabable`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Player/Interaction/Grabable.cs)
   - [`Grab`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Player/Interaction/Grab.cs)
 
 - Player Manager:
-  - [`PlayerManager`](#)
-  - [`PlayerRegister`](#)
+  - [`PlayerManager`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/Movement/PlayerManager.cs)
+  - [`PlayerRegister`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Framework/PlayerRegister.cs)
 
 ### Contents
 
@@ -194,6 +194,13 @@ ___
 ___
 
 ### Testing tools by Daniel Nijkamp
+
+
+### Linked scripts:
+ - [`EventDebugger`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Framework/Testing/EventDebugger.cs)
+ - [`InputActionDebugger`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Framework/Testing/InputActionDebugger.cs)
+ - [`Transition`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Gameflow/Transition.cs) 
+  
 
 ### Info
 
