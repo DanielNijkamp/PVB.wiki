@@ -46,7 +46,8 @@ This feature has multiple sections each with their own explanation
   - [`Grab`](https://github.com/DanielNijkamp/PVB/blob/develop/Assets/Scripts/Player/Interaction/Grab.cs)
 
 - Player Manager:
-  - [`Player Manager`](#)
+  - [`PlayerManager`](#)
+  - [`PlayerRegister`](#)
 
 ### Contents
 
