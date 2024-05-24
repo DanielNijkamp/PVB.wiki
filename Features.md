@@ -77,13 +77,14 @@ For our project we wanted to have our input be event based and for that we need 
 
 The values recieved from the input system are a `Vector2` and we have a Movement script that takes in this vector2 and moves our player
 
-| ![MappedEvents](https://github.com/DanielNijkamp/PVB/assets/70896820/09ce0643-672d-40e6-8bf6-4ec582675f18) | 
+| ![playerEvents](https://github.com/DanielNijkamp/PVB/assets/70896820/593b804c-587e-4818-96ef-3d09202f2de0) | 
 |:--:| 
 | *Player movement methods mapped to input events passing `CallbackContext` from which values are read from* |
 
 
 
-| ![Inputs](https://github.com/DanielNijkamp/PVB/assets/70896820/f099e949-bbf3-48e6-8e51-3ae7411b7de8) |
+
+| ![Inputs](https://github.com/DanielNijkamp/PVB/assets/70896820/fb5eea53-9846-481d-8478-9ed904ef2e3a) |
 |:--:| 
 | *Input map containing all input mappings of controller and keyboard* |
 
@@ -94,7 +95,8 @@ Our player movement is WASD and the camera perspective is top down. we want the 
 We have a scriptable object named [`DirectionSettings`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/DirectionSettings.cs) where a array of [`DirectionSetting`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/DirectionSetting.cs)'s are stored. a directionSetting is a way of mapping a certain direction to a `Vector3` value. so Up can be `Vector3.Up` or `Vector3.right`. We can set a value foreach direction and save this as a setting. we can then also then switch settings if we ever needed to rotate the camera without it influencing the movement. 
 
 
-| ![DirectionSettings](https://github.com/DanielNijkamp/PVB/assets/70896820/dfa93f56-41e3-44d3-b3db-ddc095a96202)|
+
+| ![DirectionSettings](https://github.com/DanielNijkamp/PVB/assets/70896820/10abcefb-181b-4067-9af7-2489b4cb67bf) |
 |:--:| 
 | *Scriptable object where you can switch between different settings to use* |
 
@@ -103,7 +105,8 @@ We have a scriptable object named [`DirectionSettings`](https://github.com/Danie
 
 In our movement script we update the input we recieve via events. but move our player via `FixedUpdate` like one normally would. Any inputs we recieve are stored and used in the next frame where the input is passed to the [`DirectionMediator`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/DirectionMediator.cs) which returns a vector2 that the player can use to move the model
 
-| ![Movement](https://github.com/DanielNijkamp/PVB/assets/70896820/89a983bb-ebe5-4238-8b57-87e8de8bbd5f) |
+
+| ![Movement](https://github.com/DanielNijkamp/PVB/assets/70896820/e08d537f-6785-4136-bf52-809fb398ba0b) |
 |:--:| 
 | *Raw input from Unity is transformed via the mediator and then used inside the movement script* |
 
