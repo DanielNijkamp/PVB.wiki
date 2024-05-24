@@ -112,23 +112,31 @@ In our movement script we update the input we recieve via events. but move our p
 
 
 ##### Movement-UML
-|![Movement UML](https://github.com/DanielNijkamp/PVB/assets/70896820/bdc9585a-830a-4bb8-92e5-b71de89822e6) |
+|![Movement UML (1)](https://github.com/DanielNijkamp/PVB/assets/70896820/733009ba-151b-42f5-933f-495a2cc89782) |
 |:--:| 
 
 
-#### Interaction
 
-For interaction we have a way of checking if the player is near the interactable that the player is able to interact with that interactable. we have `onTriggerEnter` and `onTriggerExit` events that will be used in combination with a UI script to show the player that he can interact with the object.
+#### Interactor
 
-The onEnter and onExit events also enable and disable a `InputAction` which enable or disable the input for that interactable. making it so that you are able to interact with that interactable
+For our interaction to work we have a script on the player that checks for nearby interactables. and then calls the event on that interactable.
+The interactable has its own event instead of using the event from the interactor so that we dont need to deal with references breaking in between scenes or with isolated prefabs.
 
-|![Interactable](https://github.com/DanielNijkamp/PVB/assets/70896820/acfef9a0-3a3d-4cf8-9d9b-60497b6219ea) |
+The logic used to be reversed where the interactable would just be 1 thing in itself but now the interactable is just a event with the player acting on it, this makes more sense if you think about the player having control over the object instead of the reverse. 
+
+
+| ![Interactor](https://github.com/DanielNijkamp/PVB/assets/70896820/eda693c4-3022-4c87-914d-dad3f2416e98) |
 |:--:| 
-| *Interactable script seen via the inspector with debug methods that are called* |
+| *Interactor seen from the inspector. has a event to play player animations aswell.* |
+
+
+| ![Interactable](https://github.com/DanielNijkamp/PVB/assets/70896820/a9d0d2c0-f7b7-4e81-ac8f-301093d88b45) |
+|:--:| 
+| *Interactable script is just a event.* |
 
 #### Grabbing
 
-We have a seperate script on the player that checks if any Grabables are nearby and are not owned by a player. it will then grab the nearest. It also has the same functionality as the interactable where it checks if objects are near and then enables the input for that object. in this case it check if any grabable are in range and enables the input to enable grabbing. 
+We have a seperate script on the player that checks if any Grabables are nearby and are not owned by a player. it will then grab the nearest. 
 
 |![Grab](https://github.com/DanielNijkamp/PVB/assets/70896820/de0a71f3-3c88-49ed-ae08-da6aa084f23f) |
 |:--:| 
