@@ -82,8 +82,6 @@ The values recieved from the input system are a `Vector2` and we have a Movement
 | *Player movement methods mapped to input events passing `CallbackContext` from which values are read from* |
 
 
-
-
 | ![Inputs](https://github.com/DanielNijkamp/PVB/assets/70896820/fb5eea53-9846-481d-8478-9ed904ef2e3a) |
 |:--:| 
 | *Input map containing all input mappings of controller and keyboard* |
@@ -93,7 +91,6 @@ The values recieved from the input system are a `Vector2` and we have a Movement
 Our player movement is WASD and the camera perspective is top down. we want the movement to be done equal to the camera's movement however we could have that the camera rotates or moves in different ways. using Vector3 is possible but only without rotation. Then i decided to create a mediator that takes the input from the input system and transforms it so we can move independantly from the world and camera along world vectors.
 
 We have a scriptable object named [`DirectionSettings`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/DirectionSettings.cs) where a array of [`DirectionSetting`](https://github.com/DanielNijkamp/PVB/blob/master/Assets/Scripts/Player/DirectionSetting.cs)'s are stored. a directionSetting is a way of mapping a certain direction to a `Vector3` value. so Up can be `Vector3.Up` or `Vector3.right`. We can set a value foreach direction and save this as a setting. we can then also then switch settings if we ever needed to rotate the camera without it influencing the movement. 
-
 
 
 | ![DirectionSettings](https://github.com/DanielNijkamp/PVB/assets/70896820/10abcefb-181b-4067-9af7-2489b4cb67bf) |
@@ -136,9 +133,10 @@ The logic used to be reversed where the interactable would just be 1 thing in it
 
 #### Grabbing
 
-We have a seperate script on the player that checks if any Grabables are nearby and are not owned by a player. it will then grab the nearest. 
+We have a Grab script on the player that checks for any nearby grabable objects and is able to pick them up. we also have a force release method if we ever need to suddenly drop it by a external factor. 
 
-|![Grab](https://github.com/DanielNijkamp/PVB/assets/70896820/de0a71f3-3c88-49ed-ae08-da6aa084f23f) |
+
+|![Grabbing](https://github.com/DanielNijkamp/PVB/assets/70896820/81154480-45d7-42d3-8bfa-3dcdcc8bd066) |
 |:--:| 
 | *Grab script as seen via the inspector with some events and settings* |
 
@@ -153,8 +151,41 @@ This script is used by the grab script to notify if a object is owned and also e
 
 #### Interactivity UML
 
-|![Interactivity UML](https://github.com/DanielNijkamp/PVB/assets/70896820/51976d23-a7a2-47e0-9157-98bfff8cdf81) |
+| ![Interactivity UML (1)](https://github.com/DanielNijkamp/PVB/assets/70896820/acad46a1-647a-400f-9aa1-3027c8289d1b) |
 |:--:| 
+
+### Player manager
+
+We also had to device a special way of registering our player inputs because we want to register our inputs first then afterwards actually spawn the player. All the methods are connected via events from the input system. so when the input system notifies that a input has been connected we sent that information via event to our PlayerRegister. then afterwards in the next scene the playerManager spawns the players using the inputs from PlayerRegister
+
+Unity already provides somewhat simular behaviour to this but if a device is connected it instantly spawns a player. and we cannot seperate this. therefore we need to create a custom solution to not only register the devices but also spawn the players and assign those inputs to those spawned players.
+
+| ![PlayerRegister](https://github.com/DanielNijkamp/PVB/assets/70896820/a4222802-0b08-4853-bf18-64c989d1131a) |
+|:--:| 
+| *Code snippet showing the RegisterPlayer method that is called with once a input is connected (called via event)* |
+
+|![PlayerManager](https://github.com/DanielNijkamp/PVB/assets/70896820/6f7d33a3-125b-4a72-968f-16ef8c7efc79) |
+|:--:| 
+| *Code snippet of the logic showing how its spawning the player using registered inputs* |
+
+#### PlayerManager UML
+
+| ![Blank diagram (2)](https://github.com/DanielNijkamp/PVB/assets/70896820/757473cc-391b-4714-a45b-983a886b900d) |
+|:--:| 
+
+### Animation
+
+We want our player to also have animations and that our player can for example move and grab at the same time. for this we use layer blending where we have multiple layers. we also had to make it so that with the walking animation the arms and legs are seperated. 
+
+| ![layers](https://github.com/DanielNijkamp/PVB/assets/70896820/05278661-6f2d-438f-bb97-14caa62fe780) |
+|:--:| 
+| *Grabbable as seen via the inspector* |
+
+![WalkingLegs](https://github.com/DanielNijkamp/PVB/assets/70896820/5b1079fe-568c-4b0a-b8e6-e037ebcf61bb)
+![WalkingArms](https://github.com/DanielNijkamp/PVB/assets/70896820/d16cbd85-8271-4d23-97d6-413cd38c3762)
+![InteractionAnimations](https://github.com/DanielNijkamp/PVB/assets/70896820/f5c47cb8-e940-42ad-9fc0-75d67fb3d2ae)
+
+Here are all the layers each with their own animations and transition from states. it was better to use transitions instead of transitioning the animations via code since they create a smoother effect.
 
 ___
 <p align="center">End of Section</p>
