@@ -61,10 +61,10 @@ This feature has multiple sections each with their own explanation
   - [Grabbing](#grabbing)
   - [Grabable](#grabable)
   - [Interactivity UML](#interactivity-uml)
-- [`Player Manager`](#playermanager):
+- [`Player Manager`](#player-manager):
    - [Input handling](#input-handling)
    - [Player Spawning](#player-spawning)
-- [`Animation`](#animation):
+- [`Animation`](#animations):
   - [Animations](#animations)
   - [Layer blending](#layer-blending)
   - [Avatar masks](#avatar-masks)
@@ -115,7 +115,7 @@ In our movement script we update the input we recieve via events. but move our p
 
 
 
-#### Interactor
+#### Interaction
 
 For our interaction to work we have a script on the player that checks for nearby interactables. and then calls the event on that interactable.
 The interactable has its own event instead of using the event from the interactor so that we dont need to deal with references breaking in between scenes or with isolated prefabs.
@@ -174,7 +174,7 @@ Unity already provides somewhat simular behaviour to this but if a device is con
 | ![Blank diagram (2)](https://github.com/DanielNijkamp/PVB/assets/70896820/757473cc-391b-4714-a45b-983a886b900d) |
 |:--:| 
 
-### Animation
+### Animations
 
 We want our player to also have animations and that our player can for example move and grab at the same time. for this we use layer blending where we have multiple layers. we also had to make it so that with the walking animation the arms and legs are seperated. 
 
