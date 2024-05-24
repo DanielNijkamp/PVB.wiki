@@ -312,8 +312,11 @@ ___
 <a name = "Cinemachine"></a>
 [Cinemachine](https://unity.com/unity/features/editor/art-and-design/cinemachine) is a unity package that developers can import for a camera management system. Cinemachine has multiple options and configurations to manage your cameras in your scene without using code.<br>
 We specifically used the the [group target](https://docs.unity3d.com/Packages/com.unity.cinemachine@2.3/manual/CinemachineTargetGroup.html) function to ensure that the camera not only tracks the players but also keeps them and the level on screen.
+<br>
+In the scene the camera view there are multiple cameras that switch by changing the priority value of the cameras. this is done through a script.
+<br>
+![Blank diagram](https://github.com/DanielNijkamp/PVB/assets/70643013/9a68cf73-06a9-4dbb-ad9e-5aedc668ebea)
 
-#
 
 ### Sequence system by Joao Jubitana and Jordan Ross
 
