@@ -11,3 +11,10 @@
 * [Technical design](https://github.com/DanielNijkamp/PVB/wiki/Technical-design)
 * [Version control conventions](https://github.com/DanielNijkamp/PVB/wiki/Version-Control-Conventions)
 * [Usertesting](https://github.com/DanielNijkamp/PVB/wiki/Usertesting)
+
+Additional documents
+* [Daily Scrum](https://github.com/DanielNijkamp/PVB/blob/master/examFiles/Documents/Daily_scrum.pdf)
+* [Feedback Sprint review](https://github.com/DanielNijkamp/PVB/blob/master/examFiles/Documents/Feedback%20Sprint%20Review.pdf)
+* [Sprint refinement](https://github.com/DanielNijkamp/PVB/blob/master/examFiles/Documents/Sprint_refinement.pdf)
+* [Sprint retrospective](https://github.com/DanielNijkamp/PVB/blob/master/examFiles/Documents/Sprint_Retrospective.pdf)
+* [Sprint Planning](https://github.com/DanielNijkamp/PVB/blob/master/examFiles/Documents/Sprints_planning.pdf)
