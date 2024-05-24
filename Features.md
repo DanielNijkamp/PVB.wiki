@@ -380,6 +380,12 @@ It will recieve a type and will then submit the given as a value to the manager 
 
 The Sequence Item class is a abstract class that can be inherited by other classes in to become a part of the sequence puzzle and be able to submit a player input to the puzzle.
 
+
+___
+<p align="center">End of Section</p>
+
+___
+
 ### Light Shadow puzzle by Jordan Ross
 
 ### Info:
