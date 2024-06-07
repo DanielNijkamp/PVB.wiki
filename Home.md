@@ -21,8 +21,8 @@ Additional documents
 
 Herkansing documenten
 
-* [Sprint 3 Retrospective + reflectie]()
-* [Usertest plan van aanpak]()
-* [Usertest conclusies]()
-* [Sprint 4 planning]()
+* [Sprint 3 Retrospective + reflectie](https://github.com/DanielNijkamp/PVB/blob/master/Documents/Herkansing/Sprint%203%20Retrospective.pdf)
+* [Usertest plan van aanpak](https://github.com/DanielNijkamp/PVB/blob/master/Documents/Herkansing/Usertest%20plan%20van%20aanpak.pdf)
+* [Usertest feedback](https://github.com/DanielNijkamp/PVB/blob/master/Documents/Herkansing/Usertest%20feedback.pdf)
+* [Sprint 4 planning](https://github.com/DanielNijkamp/PVB/blob/master/Documents/Herkansing/Sprint%20planning.pdf)
 * [Sprint 4 Trello board](https://trello.com/b/8wimVFlW/pvb-herkansing-sprint-4)
