@@ -18,3 +18,7 @@ Additional documents
 * [Sprint refinement](https://github.com/DanielNijkamp/PVB/blob/master/Documents/Sprint_refinement.pdf)
 * [Sprint retrospective](https://github.com/DanielNijkamp/PVB/blob/master/Documents/Sprint_Retrospective.pdf)
 * [Sprint Planning](https://github.com/DanielNijkamp/PVB/blob/master/Documents/Sprints_planning.pdf)
+
+Herkansing documenten
+
+* [Sprint 4 planning](https://trello.com/b/8wimVFlW/pvb-herkansing-sprint-4)
