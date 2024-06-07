@@ -21,4 +21,8 @@ Additional documents
 
 Herkansing documenten
 
-* [Sprint 4 planning](https://trello.com/b/8wimVFlW/pvb-herkansing-sprint-4)
+* [Sprint 3 Retrospective + reflectie]()
+* [Usertest plan van aanpak]()
+* [Usertest conclusies]()
+* [Sprint 4 planning]()
+* [Sprint 4 Trello board](https://trello.com/b/8wimVFlW/pvb-herkansing-sprint-4)
